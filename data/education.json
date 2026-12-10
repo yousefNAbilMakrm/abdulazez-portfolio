@@ -1,0 +1,41 @@
+[
+  {
+    "degree": {
+      "en": "PhD candidate, Business Management (Project Management)",
+      "ar": "مرشح لدرجة الدكتوراه في إدارة الأعمال (إدارة المشاريع)"
+    },
+    "school": {
+      "en": "The British University in Dubai",
+      "ar": "الجامعة البريطانية في دبي"
+    },
+    "years": "In progress",
+    "years_ar": "قيد الدراسة",
+    "src": "CV"
+  },
+  {
+    "degree": {
+      "en": "Master of Information Technology Management and Governance",
+      "ar": "ماجستير إدارة وحوكمة تقنية المعلومات"
+    },
+    "school": {
+      "en": "Canadian University Dubai",
+      "ar": "الجامعة الكندية في دبي"
+    },
+    "years": "2019–2020",
+    "years_ar": "2019–2020",
+    "src": "CV; asa1918.ae"
+  },
+  {
+    "degree": {
+      "en": "Bachelor of Science in Digital Forensics",
+      "ar": "بكالوريوس العلوم في الأدلة الجنائية الرقمية"
+    },
+    "school": {
+      "en": "The American University in the Emirates",
+      "ar": "الجامعة الأمريكية في الإمارات"
+    },
+    "years": "2010–2014",
+    "years_ar": "2010–2014",
+    "src": "asa1918.ae; confirmed 9 Dec 2026"
+  }
+]

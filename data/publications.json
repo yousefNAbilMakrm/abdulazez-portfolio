@@ -1,0 +1,34 @@
+[
+  {
+    "year": "2025",
+    "lang": "EN",
+    "title": {
+      "en": "The End of the Traditional Search Era: The Radical Transformation of Knowledge Acquisition through Artificial Intelligence",
+      "ar": "نهاية عصر البحث التقليدي: التحول الجذري في اكتساب المعرفة عبر الذكاء الاصطناعي"
+    },
+    "where": "Zenodo",
+    "text": {
+      "en": "How large language models are replacing keyword search with direct answers — and what that means for publishers, critical thinking, less widely spoken languages and copyright. The article calls for governance that requires source transparency and human verification.",
+      "ar": "كيف تستبدل النماذج اللغوية الكبيرة البحثَ بالكلمات المفتاحية بإجابات مباشرة، وما يعنيه ذلك للناشرين والتفكير النقدي واللغات الأقل انتشارًا وحقوق النشر. ويدعو المقال إلى حوكمة تُلزم بالشفافية في المصادر والتحقق البشري."
+    },
+    "file": "portfolio prep 20261209/Articles and pepers/The End of the Traditional Search Era Abdulazez AlAmim.pdf",
+    "link": null,
+    "pdf": "assets/docs/end-of-traditional-search-era.pdf"
+  },
+  {
+    "year": "2025",
+    "lang": "AR",
+    "title": {
+      "en": "Derived Data from Documents and Archives: The Untapped Resource and the Oil of the Future",
+      "ar": "البيانات الصادرة من الوثائق والأرشيفات: المورد غير المستغل ونفط المستقبل"
+    },
+    "where": "ResearchGate",
+    "text": {
+      "en": "Institutional archives hold patterns, timestamps and decisions that, once analysed, can inform economic policy and national resilience — with lessons from Singapore, Rwanda, Brazil, India and Germany.",
+      "ar": "تحتفظ الأرشيفات المؤسسية بأنماط وطوابع زمنية وقرارات، يمكنها بعد تحليلها أن توجّه السياسات الاقتصادية وتعزز المرونة الوطنية، مع دروس من سنغافورة ورواندا والبرازيل والهند وألمانيا."
+    },
+    "file": "portfolio prep 20261209/Articles and pepers/البيانات الصادرة من الوثائق و الأرشيفات.pdf",
+    "link": "https://www.researchgate.net/profile/Abdulazez-Alamim-2",
+    "pdf": "assets/docs/derived-data-from-archives-ar.pdf"
+  }
+]

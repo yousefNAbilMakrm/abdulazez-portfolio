@@ -1,0 +1,345 @@
+{
+ "groups": {
+  "ai": {
+   "en": "AI platforms",
+   "ar": "منصات الذكاء الاصطناعي"
+  },
+  "publishing": {
+   "en": "Digital publishing & heritage",
+   "ar": "النشر الرقمي والتراث"
+  },
+  "enterprise": {
+   "en": "Enterprise IT & employee experience",
+   "ar": "تقنية المعلومات المؤسسية وتجربة الموظفين"
+  },
+  "security": {
+   "en": "Security & governance",
+   "ar": "الأمن والحوكمة"
+  }
+ },
+ "items": [
+  {
+   "group": "ai",
+   "name": {
+    "en": "NLA AI Department portal",
+    "ar": "بوابة إدارة الذكاء الاصطناعي"
+   },
+   "text": {
+    "en": "An internal portal of ready-to-use AI agents organised by team (Research, Archiving, IT & Digital Solutions, Productivity), with ratings, favourites and history.",
+    "ar": "بوابة داخلية لوكلاء ذكاء اصطناعي جاهزين للاستخدام، مصنفة حسب الفرق (البحوث، والأرشفة، وتقنية المعلومات والحلول الرقمية، والإنتاجية)، مع التقييمات والمفضلة وسجل الاستخدام."
+   },
+   "image": "media/08-video-stills/nla-ai-department-portal.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "AI workflow builder",
+    "ar": "منشئ مسارات العمل الذكية"
+   },
+   "text": {
+    "en": "Staff chain agents into reusable workflows, for example video → transcription → document → translation, and share them with colleagues.",
+    "ar": "يربط الموظفون الوكلاء في مسارات عمل قابلة لإعادة الاستخدام، مثل: فيديو ← تفريغ نصي ← مستند ← ترجمة، ويشاركونها مع زملائهم."
+   },
+   "image": "media/08-video-stills/ai-workflow-builder.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Virtual 3D AI agents hall",
+    "ar": "القاعة الافتراضية ثلاثية الأبعاد لوكلاء الذكاء الاصطناعي"
+   },
+   "text": {
+    "en": "An immersive 3D space where each AI agent appears as a robot in its team's zone; clicking a robot opens the agent.",
+    "ar": "مساحة تفاعلية ثلاثية الأبعاد يظهر فيها كل وكيل ذكاء اصطناعي على هيئة روبوت في منطقة فريقه، وبالنقر عليه يُفتح الوكيل."
+   },
+   "image": "media/08-video-stills/ai-virtual-agents-hall.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "nlaGPT — private generative AI",
+    "ar": "nlaGPT — ذكاء اصطناعي توليدي خاص"
+   },
+   "text": {
+    "en": "Developed and run entirely in-house with no external cloud dependency, so sensitive data never leaves the institution. It drafts correspondence, summarises documents and answers questions.",
+    "ar": "طُوّر ويُشغَّل داخليًا بالكامل دون الاعتماد على خدمات سحابية خارجية، فلا تغادر البيانات الحساسة المؤسسة. يصوغ المراسلات ويلخص الوثائق ويجيب عن الاستفسارات."
+   },
+   "image": null,
+   "src": "NLA Sharjah Award file p.14"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "RAG agent — ask your documents",
+    "ar": "وكيل الاسترجاع المعزز — اسأل وثائقك"
+   },
+   "text": {
+    "en": "Upload a PDF and ask questions in Arabic or English; answers are drawn only from the document.",
+    "ar": "ارفع ملف PDF واطرح أسئلتك بالعربية أو الإنجليزية، لتأتي الإجابات من محتوى الوثيقة وحدها."
+   },
+   "image": "media/08-video-stills/ai-rag-agent.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Face similarity & event face recognition",
+    "ar": "البحث بتشابه الوجوه والتعرف على الوجوه في الفعاليات"
+   },
+   "text": {
+    "en": "Finds every photo of a person across the archive's internal databases within seconds, speeding up classification of visual material.",
+    "ar": "يعثر على جميع صور الشخص في قواعد بيانات الأرشيف الداخلية خلال ثوانٍ، مما يسرّع تصنيف المواد المرئية."
+   },
+   "image": null,
+   "src": "NLA Sharjah Award file p.15; Al Bayan"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Image similarity search",
+    "ar": "البحث بتشابه الصور"
+   },
+   "text": {
+    "en": "Retrieves visually similar photographs (the same car, aircraft or scene) from the photo archive in seconds.",
+    "ar": "يسترجع الصور المتشابهة بصريًا (السيارة نفسها أو الطائرة أو المشهد) من أرشيف الصور خلال ثوانٍ."
+   },
+   "image": null,
+   "src": "NLA Sharjah Award file p.15"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Transcription & translation",
+    "ar": "التفريغ الصوتي والترجمة"
+   },
+   "text": {
+    "en": "Converts audio and video into editable Arabic or foreign-language text, supports the oral history collection, and translates into several languages.",
+    "ar": "يحوّل التسجيلات الصوتية والمرئية إلى نصوص قابلة للتحرير بالعربية واللغات الأجنبية، ويدعم مجموعة التاريخ الشفهي، ويترجم إلى عدة لغات."
+   },
+   "image": "media/08-video-stills/ai-transcription-agent.jpg",
+   "src": "NLA Sharjah Award file p.16; demo videos"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Advanced OCR for manuscripts",
+    "ar": "التعرف الضوئي المتقدم على المخطوطات"
+   },
+   "text": {
+    "en": "Reads historical Arabic manuscripts and handwriting, with smart indexing and automatic classification.",
+    "ar": "يقرأ المخطوطات العربية التاريخية والخطوط اليدوية، مع الفهرسة الذكية والتصنيف الآلي."
+   },
+   "image": null,
+   "src": "CV; NLA Sharjah Award file p.20"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "National Archives AI Assistant",
+    "ar": "المساعد الذكي للأرشيف الوطني"
+   },
+   "text": {
+    "en": "A conversational search assistant that answers questions about the archive and returns matching photos and documents.",
+    "ar": "مساعد بحث حواري يجيب عن الأسئلة المتعلقة بالأرشيف ويعرض الصور والوثائق المطابقة."
+   },
+   "image": "media/08-video-stills/national-archives-ai-assistant.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "ai",
+   "name": {
+    "en": "Smart search & process automation",
+    "ar": "البحث الذكي وأتمتة العمليات"
+   },
+   "text": {
+    "en": "AI-enabled search across content systems built on Elasticsearch, plus robotic process automation (RPA) for routine workflows.",
+    "ar": "بحث ذكي عبر أنظمة المحتوى مبني على Elasticsearch، إلى جانب أتمتة العمليات الروبوتية (RPA) لمهام العمل الروتينية."
+   },
+   "image": null,
+   "src": "CV; Al Bayan; 2025 Awards.docx"
+  },
+  {
+   "group": "publishing",
+   "name": {
+    "en": "\"Al Isdarat\" publications app",
+    "ar": "تطبيق «الإصدارات»"
+   },
+   "text": {
+    "en": "All NLA publications in Arabic and English, with an AI companion to discuss each book, a page-turning reader, in-text search, synced audiobooks, parallel translations and QR codes. Available on the App Store and Google Play; launched at GITEX Global 2025.",
+    "ar": "جميع إصدارات الأرشيف والمكتبة الوطنية بالعربية والإنجليزية، مع رفيق ذكي لمحاورة كل كتاب، وقارئ يحاكي تقليب الصفحات، وبحث داخل النص، وكتب مسموعة متزامنة، وترجمات متوازية، ورموز QR. متاح على App Store وGoogle Play، وأُطلق في جيتكس جلوبال 2025."
+   },
+   "image": "media/08-video-stills/nla-publications-flipbook-web.jpg",
+   "src": "Al Bayan; NLA Sharjah Award file pp.12–14; demo videos"
+  },
+  {
+   "group": "publishing",
+   "name": {
+    "en": "Digital Library management system",
+    "ar": "نظام إدارة المكتبة الرقمية"
+   },
+   "text": {
+    "en": "Back-office for publications: metadata, languages, flipbook, interactive text, audio and publishing controls.",
+    "ar": "نظام خلفي لإدارة الإصدارات: البيانات الوصفية، واللغات، وخاصية التقليب، والنص التفاعلي، والصوت، وضوابط النشر."
+   },
+   "image": "media/08-video-stills/digital-library-admin.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "publishing",
+   "name": {
+    "en": "Historical newspaper archive",
+    "ar": "أرشيف الصحف التاريخية"
+   },
+   "text": {
+    "en": "A digitised collection of historical newspapers with page-level upload, review and browsing.",
+    "ar": "مجموعة رقمية من الصحف التاريخية مع رفع الصفحات ومراجعتها وتصفحها."
+   },
+   "image": "media/08-video-stills/newspaper-archive-platform.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "publishing",
+   "name": {
+    "en": "Media Management System (MMS)",
+    "ar": "نظام إدارة الوسائط"
+   },
+   "text": {
+    "en": "Catalogues and searches audio-visual collections: oral history, photographs, video and audio.",
+    "ar": "يفهرس المجموعات السمعية والبصرية ويتيح البحث فيها: التاريخ الشفهي، والصور، والفيديو، والتسجيلات الصوتية."
+   },
+   "image": "media/08-video-stills/mms-media-management-system.jpg",
+   "src": "Demo video"
+  },
+  {
+   "group": "publishing",
+   "name": {
+    "en": "\"Watheq\" community archiving app",
+    "ar": "تطبيق «وثّق» للأرشفة المجتمعية"
+   },
+   "text": {
+    "en": "A secure cloud app where citizens and residents upload and preserve family documents, testimonies and old photos on protected government servers.",
+    "ar": "تطبيق سحابي آمن يتيح للمواطنين والمقيمين رفع وثائقهم العائلية وشهاداتهم وصورهم القديمة وحفظها على خوادم حكومية محمية."
+   },
+   "image": null,
+   "src": "NLA Sharjah Award file p.22"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "Employee services super-app",
+    "ar": "التطبيق الموحد لخدمات الموظفين"
+   },
+   "text": {
+    "en": "One mobile app for all employee services.",
+    "ar": "تطبيق جوال واحد لجميع خدمات الموظفين."
+   },
+   "image": null,
+   "src": "CV"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "Remote work & Al Hosn integration (COVID-19)",
+    "ar": "العمل عن بُعد والتكامل مع تطبيق الحصن (كوفيد-19)"
+   },
+   "text": {
+    "en": "Full remote-work infrastructure and integration with the national Al Hosn app during the pandemic.",
+    "ar": "بنية تحتية متكاملة للعمل عن بُعد، وتكامل مع تطبيق الحصن الوطني خلال الجائحة."
+   },
+   "image": null,
+   "src": "CV"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "National digital repository & archiving dashboard",
+    "ar": "المستودع الرقمي الوطني ولوحة متابعة الأرشفة"
+   },
+   "text": {
+    "en": "A national digital repository and a unified dashboard across archiving systems.",
+    "ar": "مستودع رقمي وطني ولوحة متابعة موحدة لأنظمة الأرشفة."
+   },
+   "image": null,
+   "src": "CV"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "IT service management",
+    "ar": "إدارة خدمات تقنية المعلومات"
+   },
+   "text": {
+    "en": "Automated IT service management with an advanced ticketing system.",
+    "ar": "إدارة آلية لخدمات تقنية المعلومات بنظام تذاكر متقدم."
+   },
+   "image": null,
+   "src": "CV"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "NLA website (Liferay)",
+    "ar": "الموقع الإلكتروني للأرشيف والمكتبة الوطنية (Liferay)"
+   },
+   "text": {
+    "en": "Recognised as the best-developed Liferay-based website.",
+    "ar": "حاز التقدير بوصفه أفضل موقع مطوَّر على منصة Liferay."
+   },
+   "image": null,
+   "src": "CV",
+   "search": false
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "Customer relationship management (CRM)",
+    "ar": "نظام إدارة علاقات المتعاملين (CRM)"
+   },
+   "text": {
+    "en": "A CRM system that brings the institution's customer interactions and service requests into one place.",
+    "ar": "نظام لإدارة علاقات المتعاملين يجمع تواصل المؤسسة مع المتعاملين وطلبات الخدمة في مكان واحد."
+   },
+   "src": "User, 10 Dec 2026"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "Warehouse management system",
+    "ar": "نظام إدارة المستودعات"
+   },
+   "text": {
+    "en": "A system for managing the institution's stores: stock, storage locations and the movement of items.",
+    "ar": "نظام لإدارة مستودعات المؤسسة: المخزون ومواقع التخزين وحركة المواد."
+   },
+   "src": "User, 10 Dec 2026"
+  },
+  {
+   "group": "enterprise",
+   "name": {
+    "en": "RFID tracking",
+    "ar": "التتبع بتقنية RFID"
+   },
+   "text": {
+    "en": "Radio-frequency identification (RFID) tags and readers that identify and track items automatically.",
+    "ar": "وسوم وقارئات تعريف بموجات الراديو (RFID) تتعرف على المواد وتتتبعها تلقائيًا."
+   },
+   "src": "User, 10 Dec 2026; RFID-based systems also named in his About text"
+  },
+  {
+   "group": "security",
+   "name": {
+    "en": "ISO/IEC 27001 & security operations",
+    "ar": "ISO/IEC 27001 وعمليات الأمن السيبراني"
+   },
+   "text": {
+    "en": "Information security management certified to ISO/IEC 27001, with Splunk and Vectra for monitoring and threat detection. All AI systems were developed in-house under strict data-protection protocols.",
+    "ar": "نظام لإدارة أمن المعلومات معتمد وفق ISO/IEC 27001، مع Splunk وVectra للمراقبة وكشف التهديدات. وقد طُوّرت جميع أنظمة الذكاء الاصطناعي داخليًا وفق بروتوكولات صارمة لحماية البيانات."
+   },
+   "image": null,
+   "src": "CV; Al Bayan"
+  }
+ ]
+}

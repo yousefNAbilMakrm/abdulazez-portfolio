@@ -1,0 +1,49 @@
+{
+  "intro": {
+    "en": "In June 2026 his department launched 14 AI agents in four teams. The internal portal shows them side by side, each doing one job well, all running inside the institution.",
+    "ar": "في يونيو 2026 أطلقت إدارته 14 وكيلًا للذكاء الاصطناعي ضمن أربعة فرق. تعرضها البوابة الداخلية جنبًا إلى جنب، لكل وكيل مهمة واحدة يتقنها، وجميعها تعمل داخل المؤسسة."
+  },
+  "teams": [
+    {"name": {"en": "Research", "ar": "البحوث"},
+     "agents": [
+       {"en": "Translation", "ar": "الترجمة", "desc": {"en": "Translates archival text and describes images, Arabic and English.", "ar": "يترجم النصوص الأرشيفية ويصف الصور بالعربية والإنجليزية."}},
+       {"en": "Convert to official Arabic", "ar": "التحويل إلى العربية الرسمية", "desc": {"en": "Rewrites drafts in formal, official Arabic.", "ar": "يعيد صياغة المسودات بلغة عربية رسمية."}},
+       {"en": "NLA system assistant", "ar": "مساعد أنظمة المؤسسة", "desc": {"en": "Answers staff questions about the institution's systems.", "ar": "يجيب عن أسئلة الموظفين حول أنظمة المؤسسة."}},
+       {"en": "Arabic punctuation", "ar": "علامات الترقيم العربية", "desc": {"en": "Adds correct punctuation to Arabic text.", "ar": "يضيف علامات الترقيم الصحيحة إلى النص العربي."}}]},
+    {"name": {"en": "Archiving", "ar": "الأرشفة"},
+     "agents": [
+       {"en": "Image similarity", "ar": "تشابه الصور", "desc": {"en": "Finds visually similar photos across the archive in seconds.", "ar": "يعثر على الصور المتشابهة بصريًا في الأرشيف خلال ثوانٍ."}},
+       {"en": "Face similarity", "ar": "تشابه الوجوه", "desc": {"en": "Finds every photo of a person across internal databases.", "ar": "يعثر على جميع صور الشخص في قواعد البيانات الداخلية."}},
+       {"en": "Event face recognition", "ar": "التعرف على الوجوه في الفعاليات", "desc": {"en": "Identifies known figures across event photo collections.", "ar": "يتعرف على الشخصيات المعروفة في مجموعات صور الفعاليات."}},
+       {"en": "Image analysis", "ar": "تحليل الصور", "desc": {"en": "Describes a photo and lists the objects it contains.", "ar": "يصف الصورة ويحدد العناصر التي تحتويها."}}]},
+    {"name": {"en": "IT & Digital Solutions", "ar": "تقنية المعلومات والحلول الرقمية"},
+     "agents": [
+       {"en": "RAG agent", "ar": "وكيل الاسترجاع المعزز", "desc": {"en": "Answers questions from an uploaded document only.", "ar": "يجيب عن الأسئلة من محتوى الوثيقة المرفوعة وحدها."}},
+       {"en": "OCR", "ar": "التعرف الضوئي على الحروف", "desc": {"en": "Reads scanned pages and Arabic manuscripts into text.", "ar": "يحوّل الصفحات الممسوحة والمخطوطات العربية إلى نص."}},
+       {"en": "nlaGPT", "ar": "nlaGPT", "desc": {"en": "Private generative AI: drafts, summaries and answers, fully in-house.", "ar": "ذكاء اصطناعي توليدي خاص: صياغة وتلخيص وإجابات، داخل المؤسسة بالكامل."}},
+       {"en": "Coding assistant", "ar": "مساعد البرمجة", "desc": {"en": "Helps the IT team write and review code.", "ar": "يساعد فريق تقنية المعلومات في كتابة الشيفرات ومراجعتها."}}]},
+    {"name": {"en": "Productivity", "ar": "الإنتاجية"},
+     "agents": [
+       {"en": "Transcription", "ar": "التفريغ الصوتي", "desc": {"en": "Turns audio and video into editable text.", "ar": "يحوّل التسجيلات الصوتية والمرئية إلى نص قابل للتحرير."}},
+       {"en": "Email assistant", "ar": "مساعد البريد الإلكتروني", "desc": {"en": "Drafts clear work emails.", "ar": "يصوغ رسائل بريد إلكتروني واضحة للعمل."}},
+       {"en": "Text to documents", "ar": "تحويل النص إلى مستندات", "desc": {"en": "Turns text into formatted documents.", "ar": "يحوّل النص إلى مستندات منسّقة."}},
+       {"en": "Presentation agent", "ar": "وكيل العروض التقديمية", "desc": {"en": "Builds presentation slides from content.", "ar": "يبني شرائح العرض من المحتوى."}},
+       {"en": "Clean HTML text", "ar": "تنظيف نصوص HTML", "desc": {"en": "Strips HTML tags to leave clean text.", "ar": "يزيل وسوم HTML ليبقى النص نظيفًا."}}]}
+  ],
+  "demo_note": {"en": "Demo playback: illustrative exchanges showing what each agent does. Not a live AI.", "ar": "عرض توضيحي: محادثات مصممة لبيان عمل كل وكيل، وليست ذكاءً اصطناعيًا مباشرًا."},
+  "demos": [
+    {"agent": {"en": "RAG agent", "ar": "وكيل الاسترجاع المعزز"},
+     "q": {"en": "Summarise the first chapter of the book I uploaded.", "ar": "لخّص الفصل الأول من الكتاب الذي رفعته."},
+     "a": {"en": "Reading only the uploaded PDF… The chapter introduces the historical background of the fort and the people who shaped it. Every point is taken from the document.", "ar": "أقرأ ملف PDF المرفوع فقط… يعرض الفصل الخلفية التاريخية للحصن والشخصيات التي أسهمت في تشكيله. كل نقطة مأخوذة من الوثيقة."}},
+    {"agent": {"en": "Transcription", "ar": "التفريغ الصوتي"},
+     "q": {"en": "Transcribe this oral-history interview.", "ar": "فرّغ مقابلة التاريخ الشفهي هذه."},
+     "a": {"en": "Processing the video… Arabic speech detected. Editable transcript ready, with a translation option.", "ar": "جارٍ معالجة الفيديو… تم رصد كلام بالعربية. النص المفرّغ جاهز للتحرير، مع خيار الترجمة."}},
+    {"agent": {"en": "Face similarity", "ar": "تشابه الوجوه"},
+     "q": {"en": "Find every photo of this person in the archive.", "ar": "اعثر على جميع صور هذا الشخص في الأرشيف."},
+     "a": {"en": "Searching the internal photo databases… Matching photos returned in seconds, sorted by similarity.", "ar": "جارٍ البحث في قواعد بيانات الصور الداخلية… عُرضت الصور المطابقة خلال ثوانٍ، مرتبة حسب درجة التشابه."}},
+    {"agent": {"en": "nlaGPT", "ar": "nlaGPT"},
+     "q": {"en": "Draft a reply to this letter.", "ar": "صُغ ردًا على هذه الرسالة."},
+     "a": {"en": "Drafting inside the institution's secure environment… No data leaves the building. Draft ready for your review.", "ar": "جارٍ الصياغة داخل البيئة الآمنة للمؤسسة… لا تغادر أي بيانات المبنى. المسودة جاهزة لمراجعتك."}}
+  ],
+  "src": "NLA AI Department portal demo video; WAM and Al Bayan, 12 Jun 2026; NLA Sharjah Award file"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "date": "30 Nov – 2 Dec 2026",
+    "date_ar": "30 نوفمبر – 2 ديسمبر 2026",
+    "event": {
+      "en": "37th Conference of the Arab Federation for Libraries and Information (AFLI), Rabat, Morocco",
+      "ar": "المؤتمر السابع والثلاثون للاتحاد العربي للمكتبات والمعلومات، الرباط، المغرب"
+    },
+    "text": {
+      "en": "Presented the research paper \"From Risk Management to Digital Resilience: Advanced Business Continuity Models in Digital Transformation Environments\" in the main session on AI governance frameworks, and co-led a workshop on digital transformation and IT governance in libraries. Part of the Emirates Libraries & Information Association delegation; honoured at the conference.",
+      "ar": "قدّم ورقة بحثية بعنوان «الأرشيف والمكتبة الوطنية من إدارة المخاطر إلى المرونة الرقمية: تطوير نماذج متقدمة لاستمرارية الأعمال في بيئات التحول الرقمي» في الجلسة الرئيسية «أطر حوكمة الذكاء الاصطناعي وتقنياته»، وشارك في تقديم ورشة «التحول الرقمي وحوكمة تقنيات المعلومات في المكتبات ومؤسسات المعلومات»، ضمن وفد جمعية الإمارات للمكتبات والمعلومات، وكُرِّم خلال المؤتمر."
+    },
+    "image": "media/06-conferences/afli-37th-morocco-2026-01.jpg",
+    "src": "Photos; Al Mamlaka TV; Al Bayan, 8 Dec 2026"
+  },
+  {
+    "date": "Jun 2026",
+    "date_ar": "يونيو 2026",
+    "event": {
+      "en": "American Library Association Annual Conference (150th anniversary), Chicago",
+      "ar": "مؤتمر جمعية المكتبات الأمريكية (الذكرى الـ150)، شيكاغو"
+    },
+    "text": {
+      "en": "Member of the National Library and Archives delegation, reviewing the latest practices in library management, digital preservation and AI.",
+      "ar": "عضو وفد الأرشيف والمكتبة الوطنية، للاطلاع على أحدث الممارسات في إدارة المكتبات والحفظ الرقمي والذكاء الاصطناعي."
+    },
+    "image": null,
+    "src": "nla.ae news; NLA on X, 3 Jul 2026"
+  },
+  {
+    "date": "12 Jun 2026",
+    "date_ar": "12 يونيو 2026",
+    "event": {
+      "en": "NLA Expo 2026 and World Archives Week, Abu Dhabi",
+      "ar": "معرض الأرشيف والمكتبة الوطنية 2026 وأسبوع الأرشيف العالمي، أبوظبي"
+    },
+    "text": {
+      "en": "Presented the institution's new package of electronic systems and 14 AI agents, including the Knowledge Guardian agent, the Memory smart search platform and the Roadmap task-management system.",
+      "ar": "استعرض حزمة الأنظمة الإلكترونية الجديدة للمؤسسة و14 وكيلًا للذكاء الاصطناعي، منها «حارس المعرفة» ومنصة «الذاكرة» للبحث الذكي ونظام «خريطة الطريق» لإدارة المهام."
+    },
+    "image": "media/07-events/nla-itexpo-2026-12.jpg",
+    "src": "WAM, 12 Jun 2026; Al Bayan, 12 Jun 2026; photos"
+  },
+  {
+    "date": "20 Jan 2026",
+    "date_ar": "20 يناير 2026",
+    "event": {
+      "en": "\"Heritage Guardians\" conference, Fujairah",
+      "ar": "مؤتمر «حراس التراث»، الفجيرة"
+    },
+    "text": {
+      "en": "Panellist on AI for protecting national memory: smart indexing, automatic content analysis, OCR and long-term digital preservation.",
+      "ar": "متحدث في جلسة حول توظيف الذكاء الاصطناعي لحماية الذاكرة الوطنية: الفهرسة الذكية، والتحليل الآلي للمحتوى، والتعرف الضوئي على الحروف، والحفظ الرقمي طويل الأمد."
+    },
+    "image": "media/04-press/heritage-guardians-2026-01-20.png",
+    "src": "Press screenshot; NLA Sharjah Award file p.24"
+  },
+  {
+    "date": "Nov 2025",
+    "date_ar": "نوفمبر 2025",
+    "event": {
+      "en": "Sharjah International Book Fair 2025",
+      "ar": "معرض الشارقة الدولي للكتاب 2025"
+    },
+    "text": {
+      "en": "Represented the National Library and Archives; interviewed by ARN.",
+      "ar": "مثّل الأرشيف والمكتبة الوطنية، وأجرت معه شبكة الإذاعة العربية (ARN) مقابلة."
+    },
+    "image": "media/04-press/arn-interview-sharjah-book-fair-2025.png",
+    "src": "ARN screenshot"
+  },
+  {
+    "date": "Oct 2025",
+    "date_ar": "أكتوبر 2025",
+    "event": {
+      "en": "GITEX Global 2025, Dubai",
+      "ar": "جيتكس جلوبال 2025، دبي"
+    },
+    "text": {
+      "en": "Launched the AI-powered \"Al Isdarat\" app and presented AI archiving tools.",
+      "ar": "أطلق تطبيق «الإصدارات» المدعوم بالذكاء الاصطناعي، وعرض أدوات الأرشفة الذكية."
+    },
+    "image": "media/04-press/al-bayan-2025-10-13.png",
+    "src": "Al Bayan, 13 Oct 2025"
+  },
+  {
+    "date": "2025",
+    "date_ar": "2025",
+    "event": {
+      "en": "CyberQ 2025 — Cyber Security Council",
+      "ar": "مؤتمر سايبركيو 2025 — مجلس الأمن السيبراني"
+    },
+    "text": {
+      "en": "National Library and Archives participation in the Vulnerability Discovery initiative.",
+      "ar": "مشاركة الأرشيف والمكتبة الوطنية في مبادرة «كشف الثغرات»."
+    },
+    "image": null,
+    "src": "2025 Awards.docx"
+  },
+  {
+    "date": "May 2025",
+    "date_ar": "مايو 2025",
+    "event": {
+      "en": "Albanian delegation visit, National Library and Archives",
+      "ar": "زيارة وفد ألبانيا إلى الأرشيف والمكتبة الوطنية"
+    },
+    "text": {
+      "en": "Tour of the exhibition halls, interactive displays, reading room and manuscript collections.",
+      "ar": "جولة في قاعات العرض والشاشات التفاعلية وقاعة القراءة ومجموعات المخطوطات."
+    },
+    "image": "media/07-events/albania-delegation-visit-2025-01.jpg",
+    "src": "Photos"
+  },
+  {
+    "date": "Apr 2025",
+    "date_ar": "أبريل 2025",
+    "event": {
+      "en": "Abu Dhabi International Book Fair 2025",
+      "ar": "معرض أبوظبي الدولي للكتاب 2025"
+    },
+    "text": {
+      "en": "National Library and Archives pavilion showcasing AI platforms.",
+      "ar": "جناح الأرشيف والمكتبة الوطنية لعرض منصات الذكاء الاصطناعي."
+    },
+    "image": "media/07-events/adibf-2025-book-fair-01.jpg",
+    "src": "Photos; NLA Sharjah Award file p.17"
+  },
+  {
+    "date": "Oct 2023",
+    "date_ar": "أكتوبر 2023",
+    "event": {
+      "en": "International Council on Archives Congress, Abu Dhabi 2023",
+      "ar": "مؤتمر المجلس الدولي للأرشيف، أبوظبي 2023"
+    },
+    "text": {
+      "en": "Presented the institution's advanced technologies; interviewed by WAM.",
+      "ar": "عرض التقنيات المتقدمة للمؤسسة، وأجرت معه وكالة أنباء الإمارات (وام) مقابلة."
+    },
+    "image": "media/04-press/wam-2023-10-10-ica-congress.png",
+    "src": "WAM, 10 Oct 2023"
+  }
+]

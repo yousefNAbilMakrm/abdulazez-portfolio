@@ -1,0 +1,116 @@
+[
+ {
+  "year": "2025",
+  "name": {
+   "en": "The World CIO 200 Awards (UAE edition) — \"Leader\"",
+   "ar": "جوائز The World CIO 200 (نسخة الإمارات) — لقب «قائد»"
+  },
+  "text": {
+   "en": "Recognised by the Global CIO Forum as a transformative technology leader for driving organisational excellence. Fairmont Ajman, June 2025.",
+   "ar": "تكريم من Global CIO Forum بوصفه قائدًا تقنيًا أحدث تحولًا في تحقيق التميز المؤسسي. فندق فيرمونت عجمان، يونيو 2025."
+  },
+  "personal": true,
+  "image": "media/03-awards/cio200-uae-2025-trophy.jpg",
+  "src": "Certificate 16 Jun 2025; globalcioforum.com"
+ },
+ {
+  "year": "2024",
+  "name": {
+   "en": "Excellence in CIO Leadership — Future Workspace Summit & Awards",
+   "ar": "جائزة التميز في قيادة تقنية المعلومات — قمة وجوائز Future Workspace"
+  },
+  "text": {
+   "en": "",
+   "ar": ""
+  },
+  "personal": true,
+  "image": null,
+  "src": "CV"
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "World CIO 200 Grand Finale — nominee",
+   "ar": "ترشيح للنهائي الكبير لجوائز World CIO 200"
+  },
+  "text": {
+   "en": "Nominated for the Grand Finale in Egypt, September 2025.",
+   "ar": "ترشيح للنهائي الكبير في مصر، سبتمبر 2025."
+  },
+  "personal": true,
+  "image": null,
+  "src": "2025 Awards.docx",
+  "nomination": true
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "ICA Congress Barcelona 2025 — speaker nomination",
+   "ar": "ترشيح متحدثًا في مؤتمر المجلس الدولي للأرشيف، برشلونة 2025"
+  },
+  "text": {
+   "en": "International Council on Archives Congress, \"Knowing Pasts, Creating Futures\".",
+   "ar": "مؤتمر المجلس الدولي للأرشيف بعنوان «معرفة الماضي وصناعة المستقبل»."
+  },
+  "personal": true,
+  "image": null,
+  "src": "2025 Awards.docx",
+  "nomination": true
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "GEC Awards — Best Project Implementation",
+   "ar": "جوائز GEC — أفضل تنفيذ للمشاريع"
+  },
+  "text": {
+   "en": "Won by the National Library and Archives at the 12th GEC Awards for its contribution to the regional IT sector.",
+   "ar": "فاز بها الأرشيف والمكتبة الوطنية في الدورة الثانية عشرة لجوائز GEC تقديرًا لإسهامه في قطاع تقنية المعلومات إقليميًا."
+  },
+  "personal": false,
+  "image": "media/03-awards/logo-gec.png",
+  "src": "2025 Awards.docx"
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "Government Technology Leaders Awards — Digital Transformation Leadership",
+   "ar": "جوائز قادة التقنيات الحكومية — الريادة في التحول الرقمي"
+  },
+  "text": {
+   "en": "GEC Government Vertical Day, Abu Dhabi, November 2025.",
+   "ar": "يوم القطاع الحكومي من GEC، أبوظبي، نوفمبر 2025."
+  },
+  "personal": false,
+  "image": "media/03-awards/logo-gec-government-day-2025.png",
+  "src": "2025 Awards.docx; event graphic"
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "CyberQ 2025 — honoured for the Vulnerability Discovery initiative",
+   "ar": "مؤتمر سايبركيو 2025 — تكريم ضمن مبادرة «كشف الثغرات»"
+  },
+  "text": {
+   "en": "Cyber Security Council conference on security in the quantum era.",
+   "ar": "مؤتمر مجلس الأمن السيبراني حول الأمن في العصر الكمّي."
+  },
+  "personal": false,
+  "image": "media/03-awards/cyberq-2025-honour.png",
+  "src": "2025 Awards.docx"
+ },
+ {
+  "year": "2025",
+  "name": {
+   "en": "GCC Digital Government Award — \"Best Use of AI\" entry",
+   "ar": "جائزة الحكومة الرقمية لدول مجلس التعاون — المشاركة في فئة «أفضل استخدام للذكاء الاصطناعي»"
+  },
+  "text": {
+   "en": "Six AI systems entered: face recognition, image similarity, speech-to-text, nlaGPT, RPA and advanced OCR.",
+   "ar": "ستة أنظمة مشاركة: التعرف على الوجوه، وتشابه الصور، وتحويل الكلام إلى نص، وnlaGPT، وأتمتة العمليات الروبوتية، والتعرف الضوئي المتقدم على الحروف."
+  },
+  "personal": false,
+  "image": null,
+  "src": "2025 Awards.docx"
+ }
+]

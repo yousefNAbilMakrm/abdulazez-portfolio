@@ -1,0 +1,58 @@
+{
+  "intro": {
+    "en": "As Chair of ELIA's AI and Digital Transformation Committee, he trains librarians, archivists and cultural leaders to adopt AI responsibly. His workshops are hands-on: real situations, real tools, and one rule — keep human responsibility for the final result.",
+    "ar": "بصفته رئيسًا للجنة الذكاء الاصطناعي والتحول الرقمي في جمعية المكتبات والمعلومات الإماراتية، يدرّب أمناء المكتبات والأرشيفيين وقادة المؤسسات الثقافية على تبنّي الذكاء الاصطناعي بمسؤولية. ورشه عملية: مواقف حقيقية، وأدوات حقيقية، وقاعدة واحدة: تبقى المسؤولية البشرية عن النتيجة النهائية."
+  },
+  "items": [
+    {
+      "date": "24–25 Aug 2026",
+      "date_ar": "24–25 أغسطس 2026",
+      "venue": {
+        "en": "Nabd Al Falah Centre, Abu Dhabi",
+        "ar": "مركز نبض الفلاح، أبوظبي"
+      },
+      "title": {
+        "en": "AI in Administrative Skills at Learning Resource Centres",
+        "ar": "الذكاء الاصطناعي في المهارات الإدارية في مراكز مصادر التعلم"
+      },
+      "participants": 76
+    },
+    {
+      "date": "24–25 Oct 2026",
+      "date_ar": "24–25 أكتوبر 2026",
+      "venue": {
+        "en": "American University in Dubai",
+        "ar": "الجامعة الأمريكية في دبي"
+      },
+      "title": {
+        "en": "AI in Leading Cultural Institutions: From Strategic Vision to Institutional Practice",
+        "ar": "الذكاء الاصطناعي في قيادة المؤسسات الثقافية: من الرؤية الاستراتيجية إلى التطبيق المؤسسي"
+      },
+      "participants": 56
+    },
+    {
+      "date": "2 Nov 2026",
+      "date_ar": "2 نوفمبر 2026",
+      "venue": {
+        "en": "Nabd Mohamed bin Zayed Centre, Abu Dhabi",
+        "ar": "مركز نبض محمد بن زايد، أبوظبي"
+      },
+      "title": {
+        "en": "AI in Leading Cultural Institutions: From Strategic Vision to Institutional Practice",
+        "ar": "الذكاء الاصطناعي في قيادة المؤسسات الثقافية: من الرؤية الاستراتيجية إلى التطبيق المؤسسي"
+      },
+      "participants": 38
+    }
+  ],
+  "tools": {
+    "en": [
+      "Day 1: an interactive 20-question quiz on AI leadership for libraries, archives and museums (privacy, hallucinations, bias, copyright, prompt injection, leading staff through change).",
+      "Day 2: a 24-situation questionnaire on AI tools in practice, from cloud assistants to building a private local agent."
+    ],
+    "ar": [
+      "اليوم الأول: اختبار تفاعلي من 20 سؤالًا عن قيادة الذكاء الاصطناعي في المكتبات والأرشيفات والمتاحف (الخصوصية، والهلوسة، والتحيز، وحقوق النشر، وحقن الأوامر، وقيادة الموظفين خلال التغيير).",
+      "اليوم الثاني: استبيان من 24 موقفًا عن أدوات الذكاء الاصطناعي في الممارسة العملية، من المساعدات السحابية إلى بناء وكيل محلي خاص."
+    ]
+  },
+  "src": "workshop details.txt; ELIA workshop table; quiz HTML files"
+}

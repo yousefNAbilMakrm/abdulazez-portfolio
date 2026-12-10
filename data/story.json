@@ -1,0 +1,21 @@
+{
+  "title": {"en": "From archive to AI", "ar": "من الأرشيف إلى الذكاء الاصطناعي"},
+  "intro": {"en": "Five steps that took a national archive from paper to intelligent systems.", "ar": "خمس خطوات نقلت أرشيفًا وطنيًا من الورق إلى الأنظمة الذكية."},
+  "steps": [
+    {"key": "paper", "title": {"en": "The archive", "ar": "الأرشيف"},
+     "text": {"en": "Founded in 1968, the National Library and Archives keeps the documents, manuscripts, photographs and recordings of the UAE's history. He joined in 2009 and built its modern IT foundations: networks, security and support.", "ar": "تأسس الأرشيف والمكتبة الوطنية عام 1968، ويحفظ وثائق تاريخ الإمارات ومخطوطاته وصوره وتسجيلاته. انضم إليه عام 2009 وبنى أسس بيئته التقنية الحديثة: الشبكات والأمن والدعم الفني."},
+     "image": "assets/img/albania-delegation-visit-2025-01.jpg", "src": "NLA Sharjah Award file p.3; CV"},
+    {"key": "digitise", "title": {"en": "Digitisation", "ar": "الرقمنة"},
+     "text": {"en": "A national digital repository, a historical newspaper archive and a media management system for oral history, photos, audio and video.", "ar": "مستودع رقمي وطني، وأرشيف للصحف التاريخية، ونظام لإدارة الوسائط يشمل التاريخ الشفهي والصور والتسجيلات الصوتية والمرئية."},
+     "image": "assets/img/newspaper-archive-platform.jpg", "src": "CV; demo videos"},
+    {"key": "read", "title": {"en": "Reading the archive", "ar": "قراءة الأرشيف"},
+     "text": {"en": "OCR for Arabic manuscripts and handwriting, and a transcription and translation system that turns recordings into editable text.", "ar": "تعرّف ضوئي على المخطوطات والخطوط اليدوية العربية، ونظام للتفريغ والترجمة يحوّل التسجيلات إلى نصوص قابلة للتحرير."},
+     "image": "assets/img/ai-transcription-agent.jpg", "src": "CV; NLA Sharjah Award file pp.16, 20"},
+    {"key": "search", "title": {"en": "Smart search", "ar": "البحث الذكي"},
+     "text": {"en": "Elasticsearch-based search, face and image similarity, and an AI assistant that answers questions about the archive with matching photos and documents.", "ar": "بحث مبني على Elasticsearch، وبحث بتشابه الوجوه والصور، ومساعد ذكي يجيب عن الأسئلة حول الأرشيف ويعرض الصور والوثائق المطابقة."},
+     "image": "assets/img/national-archives-ai-assistant.jpg", "src": "Al Bayan 13 Oct 2025; demo video"},
+    {"key": "agents", "title": {"en": "AI agents", "ar": "وكلاء الذكاء الاصطناعي"},
+     "text": {"en": "A private generative-AI platform (nlaGPT) and 14 AI agents launched in June 2026, including the Knowledge Guardian and the Memory search platform.", "ar": "منصة ذكاء اصطناعي توليدي خاصة (nlaGPT)، و14 وكيلًا للذكاء الاصطناعي أُطلقت في يونيو 2026، منها «حارس المعرفة» ومنصة «الذاكرة» للبحث."},
+     "image": "assets/img/nla-ai-department-portal.jpg", "src": "WAM 12 Jun 2026; NLA Sharjah Award file p.14"}
+  ]
+}

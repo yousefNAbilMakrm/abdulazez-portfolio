@@ -1,0 +1,74 @@
+[
+  {
+    "key": "restructuring",
+    "title": {
+      "en": "IT restructuring and cost savings",
+      "ar": "إعادة هيكلة تقنية المعلومات وخفض التكاليف"
+    },
+    "text": {
+      "en": "Restructured the IT department around strategic objectives and saved around AED 9 million by consolidating and optimising maintenance contracts across departments.",
+      "ar": "أعاد هيكلة إدارة تقنية المعلومات حول الأهداف الاستراتيجية، وحقق وفورات بنحو 9 ملايين درهم عبر توحيد عقود الصيانة وتحسينها في مختلف الإدارات."
+    },
+    "src": "CV"
+  },
+  {
+    "key": "ai",
+    "title": {
+      "en": "AI-powered systems",
+      "ar": "أنظمة مدعومة بالذكاء الاصطناعي"
+    },
+    "text": {
+      "en": "Built a portfolio of in-house AI tools: a private generative-AI platform (nlaGPT), OCR for Arabic manuscripts, face and image similarity search, transcription, translation, RAG agents and RPA. Six were put forward for the GCC Digital Government Award under \"Best Use of AI\". In June 2026 he presented the launch of 14 AI agents, including the Knowledge Guardian and the Memory search platform.",
+      "ar": "بنى منظومة أدوات ذكاء اصطناعي داخلية: منصة ذكاء اصطناعي توليدي خاصة (nlaGPT)، والتعرف الضوئي على حروف المخطوطات العربية، والبحث بتشابه الوجوه والصور، والتفريغ الصوتي، والترجمة، ووكلاء الاسترجاع المعزز، وأتمتة العمليات الروبوتية. وقد رُشّحت ستة منها لجائزة الحكومة الرقمية لدول مجلس التعاون الخليجي ضمن فئة «أفضل استخدام للذكاء الاصطناعي». وفي يونيو 2026 استعرض إطلاق 14 وكيلًا للذكاء الاصطناعي، منها «حارس المعرفة» ومنصة «الذاكرة» للبحث الذكي."
+    },
+    "src": "2025 Awards.docx; NLA Sharjah Award file; WAM, 12 Jun 2026"
+  },
+  {
+    "key": "iso",
+    "title": {
+      "en": "ISO/IEC 27001 certification",
+      "ar": "شهادة ISO/IEC 27001"
+    },
+    "text": {
+      "en": "Led the National Library and Archives to ISO/IEC 27001 information security certification, building on years of enforcing the standard as a security and network specialist.",
+      "ar": "قاد الأرشيف والمكتبة الوطنية للحصول على شهادة أمن المعلومات ISO/IEC 27001، مستندًا إلى سنوات من تطبيق المعيار بصفته أخصائيًا في أمن المعلومات والشبكات."
+    },
+    "src": "CV"
+  },
+  {
+    "key": "transformation",
+    "title": {
+      "en": "Digital transformation",
+      "ar": "التحول الرقمي"
+    },
+    "text": {
+      "en": "Delivered remote-work infrastructure during COVID-19, Al Hosn app integration, an all-in-one employee services app, a national digital repository and a unified dashboard for archiving systems.",
+      "ar": "أنجز البنية التحتية للعمل عن بُعد خلال جائحة كوفيد-19، والتكامل مع تطبيق الحصن، وتطبيقًا موحدًا لخدمات الموظفين، ومستودعًا رقميًا وطنيًا، ولوحة تحكم موحدة لأنظمة الأرشفة."
+    },
+    "src": "CV"
+  },
+  {
+    "key": "publishing",
+    "title": {
+      "en": "AI publishing platform",
+      "ar": "منصة نشر مدعومة بالذكاء الاصطناعي"
+    },
+    "text": {
+      "en": "Launched the \"Al Isdarat\" publications app at GITEX Global 2025: an AI reading companion, page-turning reader, audiobooks synced with the text, and parallel translations.",
+      "ar": "أطلق تطبيق «الإصدارات» في معرض جيتكس جلوبال 2025، ويضم رفيق قراءة بالذكاء الاصطناعي، وقارئًا يحاكي تقليب الصفحات، وكتبًا مسموعة متزامنة مع النص، وترجمات متوازية."
+    },
+    "src": "Al Bayan, 13 Oct 2025"
+  },
+  {
+    "key": "recognition",
+    "title": {
+      "en": "Recognised leadership",
+      "ar": "قيادة حاصلة على التقدير"
+    },
+    "text": {
+      "en": "Named a \"Leader\" at The World CIO 200 Awards (UAE edition, 2025) and received the Excellence in CIO Leadership award at the Future Workspace Summit 2024.",
+      "ar": "حصل على لقب «قائد» في جوائز The World CIO 200 (نسخة الإمارات 2025)، وعلى جائزة التميز في قيادة تقنية المعلومات في قمة Future Workspace لعام 2024."
+    },
+    "src": "CIO 200 certificate; CV"
+  }
+]

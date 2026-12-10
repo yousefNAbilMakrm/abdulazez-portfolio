@@ -1,0 +1,50 @@
+{
+  "core": {
+    "en": [
+      "IT Strategy & Governance",
+      "Digital Transformation & AI Integration",
+      "Cloud Solutions & Cybersecurity",
+      "Enterprise IT Architecture",
+      "Data Preservation & Digitisation",
+      "IT Project & Programme Management",
+      "Vendor & Stakeholder Management",
+      "Budgeting & Cost Optimisation",
+      "Business Intelligence & Data Analytics",
+      "Team Leadership & Mentorship"
+    ],
+    "ar": [
+      "استراتيجية تقنية المعلومات وحوكمتها",
+      "التحول الرقمي ودمج الذكاء الاصطناعي",
+      "الحلول السحابية والأمن السيبراني",
+      "هندسة تقنية المعلومات المؤسسية",
+      "حفظ البيانات والرقمنة",
+      "إدارة مشاريع وبرامج تقنية المعلومات",
+      "إدارة الموردين والشركاء",
+      "إعداد الميزانيات وترشيد التكاليف",
+      "ذكاء الأعمال وتحليل البيانات",
+      "قيادة الفرق والإرشاد"
+    ]
+  },
+  "tech": {
+    "en": [
+      "Generative AI & agents (nlaGPT, RAG, agentic workflows)",
+      "Private / local AI (Ollama, LM Studio, AnythingLLM)",
+      "Computer vision (face & image similarity, OCR)",
+      "Speech & language (transcription, translation, Arabic NLP)",
+      "Elasticsearch",
+      "RPA & ITSM",
+      "ISO/IEC 27001, Splunk, Vectra",
+      "Liferay, mobile apps, digital repositories"
+    ],
+    "ar": [
+      "الذكاء الاصطناعي التوليدي والوكلاء (nlaGPT، والاسترجاع المعزز، ومسارات العمل الوكيلة)",
+      "الذكاء الاصطناعي الخاص والمحلي (Ollama وLM Studio وAnythingLLM)",
+      "الرؤية الحاسوبية (تشابه الوجوه والصور، والتعرف الضوئي على الحروف)",
+      "معالجة الكلام واللغة (التفريغ الصوتي، والترجمة، ومعالجة اللغة العربية)",
+      "Elasticsearch",
+      "أتمتة العمليات الروبوتية وإدارة خدمات تقنية المعلومات",
+      "ISO/IEC 27001 وSplunk وVectra",
+      "Liferay وتطبيقات الجوال والمستودعات الرقمية"
+    ]
+  }
+}

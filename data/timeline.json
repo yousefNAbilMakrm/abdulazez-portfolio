@@ -1,0 +1,81 @@
+[
+  {
+    "period": "2026 – present",
+    "period_ar": "2026 – حتى الآن",
+    "org": {
+      "en": "Emirates Libraries & Information Association (ELIA)",
+      "ar": "جمعية المكتبات والمعلومات الإماراتية"
+    },
+    "role": {
+      "en": "Chair, Artificial Intelligence and Digital Transformation Committee",
+      "ar": "رئيس لجنة الذكاء الاصطناعي والتحول الرقمي"
+    },
+    "points": {
+      "en": [
+        "Leads the committee's AI-in-libraries programme: AI cataloguing, awareness talks, training workshops and a digital platform for government libraries.",
+        "Delivered 3 of the 2026 national AI workshops, reaching 170 participants."
+      ],
+      "ar": [
+        "يقود برنامج اللجنة لتوظيف الذكاء الاصطناعي في المكتبات: الفهرسة بالذكاء الاصطناعي، ومحاضرات التوعية، وورش التدريب، ومنصة رقمية للمكتبات الحكومية.",
+        "قدّم 3 من ورش الذكاء الاصطناعي الوطنية لعام 2026، استفاد منها 170 مشاركًا."
+      ]
+    },
+    "src": "User statement; ELIA workshop table"
+  },
+  {
+    "period": "2020 – present",
+    "period_ar": "2020 – حتى الآن",
+    "org": {
+      "en": "National Library and Archives, UAE",
+      "ar": "الأرشيف والمكتبة الوطنية"
+    },
+    "role": {
+      "en": "Director of Information Technology and Digital Solutions Department (previously Head of IT)",
+      "ar": "مدير إدارة تقنية المعلومات والحلول الرقمية (رئيس قسم تقنية المعلومات سابقًا)"
+    },
+    "points": {
+      "en": [
+        "Architected and led enterprise-wide digital transformation aligned with national objectives.",
+        "Restructured the IT department and saved around AED 9 million by consolidating maintenance contracts.",
+        "Led the institution to ISO/IEC 27001 information security certification.",
+        "Built an in-house AI portfolio: nlaGPT, OCR, face and image similarity search, transcription, translation and RAG agents.",
+        "Launched 14 AI agents and a new package of electronic systems in June 2026.",
+        "Delivered the employee services app, a national digital repository, AI-enabled search and full remote-work infrastructure during COVID-19."
+      ],
+      "ar": [
+        "صمّم وقاد التحول الرقمي على مستوى المؤسسة بما يتوافق مع الأهداف الوطنية.",
+        "أعاد هيكلة إدارة تقنية المعلومات، وحقق وفورات بنحو 9 ملايين درهم من خلال توحيد عقود الصيانة.",
+        "قاد المؤسسة إلى الحصول على شهادة أمن المعلومات ISO/IEC 27001.",
+        "بنى منظومة ذكاء اصطناعي داخلية تشمل: nlaGPT، والتعرف الضوئي على الحروف، والبحث بتشابه الوجوه والصور، والتفريغ الصوتي، والترجمة، ووكلاء الاسترجاع المعزز (RAG).",
+        "أطلق 14 وكيلًا للذكاء الاصطناعي وحزمة من الأنظمة الإلكترونية الجديدة في يونيو 2026.",
+        "أطلق تطبيق خدمات الموظفين، والمستودع الرقمي الوطني، والبحث الذكي، والبنية التحتية الكاملة للعمل عن بُعد خلال جائحة كوفيد-19."
+      ]
+    },
+    "src": "CV; 2025 Awards.docx; NLA Sharjah Award file"
+  },
+  {
+    "period": "2009 – 2020",
+    "period_ar": "2009 – 2020",
+    "org": {
+      "en": "National Library and Archives, UAE",
+      "ar": "الأرشيف والمكتبة الوطنية"
+    },
+    "role": {
+      "en": "Network Manager, Senior Information Security Specialist and Hardware Technician",
+      "ar": "مدير الشبكات، وأخصائي أول أمن المعلومات، وفني أجهزة"
+    },
+    "points": {
+      "en": [
+        "Led critical infrastructure upgrades and enforced ISO 27001 standards.",
+        "Implemented advanced security tools, including Splunk and Vectra.",
+        "Built the foundation of the institution's modern IT environment through high-quality end-user support."
+      ],
+      "ar": [
+        "قاد مشاريع تحديث البنية التحتية الحيوية، وطبّق معايير ISO 27001.",
+        "نفّذ أدوات أمنية متقدمة، منها Splunk وVectra.",
+        "أسهم في بناء أساس البيئة التقنية الحديثة للمؤسسة من خلال دعم فني عالي الجودة للمستخدمين."
+      ]
+    },
+    "src": "CV"
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "date": "8 Dec 2026",
+    "outlet": {
+      "en": "Al Bayan newspaper",
+      "ar": "صحيفة البيان"
+    },
+    "text": {
+      "en": "Coverage of his research paper and workshop at the 37th AFLI conference in Rabat.",
+      "ar": "تغطية لورقته البحثية وورشته في المؤتمر السابع والثلاثين للاتحاد العربي للمكتبات والمعلومات بالرباط."
+    },
+    "src": "albayan.ae, 8 Dec 2026"
+  },
+  {
+    "date": "Nov 2026",
+    "outlet": {
+      "en": "Al Dhafra TV — \"Through Emirati Eyes\"",
+      "ar": "قناة الظفرة — برنامج «بعيون إماراتية»"
+    },
+    "text": {
+      "en": "Two studio segments demonstrating the AI publications app and the transcription system.",
+      "ar": "فقرتان في الاستوديو لعرض تطبيق الإصدارات الذكي ونظام التفريغ الصوتي."
+    },
+    "src": "Video files"
+  },
+  {
+    "date": "12 Nov 2026",
+    "outlet": {
+      "en": "Radio interview",
+      "ar": "مقابلة إذاعية"
+    },
+    "text": {
+      "en": "15-minute interview on AI and digital transformation at the National Library and Archives.",
+      "ar": "مقابلة مدتها 15 دقيقة حول الذكاء الاصطناعي والتحول الرقمي في الأرشيف والمكتبة الوطنية."
+    },
+    "src": "Audio file",
+    "verify": true
+  },
+  {
+    "date": "12 Jun 2026",
+    "outlet": {
+      "en": "WAM — Emirates News Agency",
+      "ar": "وكالة أنباء الإمارات (وام)"
+    },
+    "text": {
+      "en": "\"National Library and Archives launches 14 AI agents\", quoting him on the Knowledge Guardian agent and the Memory platform.",
+      "ar": "«الأرشيف والمكتبة الوطنية يطلق 14 وكيلًا للذكاء الاصطناعي»، مع تصريح له حول «حارس المعرفة» ومنصة «الذاكرة»."
+    },
+    "src": "wam.ae, 12 Jun 2026"
+  },
+  {
+    "date": "13 Oct 2025",
+    "outlet": {
+      "en": "Al Bayan newspaper",
+      "ar": "صحيفة البيان"
+    },
+    "text": {
+      "en": "\"The National Library and Archives presents updated AI-powered systems.\"",
+      "ar": "«الأرشيف والمكتبة الوطنية يعرض أنظمة محدثة مدعومة بالذكاء الاصطناعي»."
+    },
+    "src": "Screenshot"
+  },
+  {
+    "date": "Nov 2025",
+    "outlet": {
+      "en": "ARN",
+      "ar": "شبكة الإذاعة العربية (ARN)"
+    },
+    "text": {
+      "en": "Interview at the Sharjah International Book Fair.",
+      "ar": "مقابلة في معرض الشارقة الدولي للكتاب."
+    },
+    "src": "Screenshot"
+  },
+  {
+    "date": "10 Oct 2023",
+    "outlet": {
+      "en": "WAM — Emirates News Agency",
+      "ar": "وكالة أنباء الإمارات (وام)"
+    },
+    "text": {
+      "en": "Interview at the International Council on Archives Congress, Abu Dhabi.",
+      "ar": "مقابلة في مؤتمر المجلس الدولي للأرشيف في أبوظبي."
+    },
+    "src": "Screenshot"
+  }
+]

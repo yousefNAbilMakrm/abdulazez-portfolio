@@ -1,0 +1,43 @@
+[
+  {
+    "value": "15+",
+    "label": {
+      "en": "Years in IT leadership",
+      "ar": "عامًا في قيادة تقنية المعلومات"
+    },
+    "src": "CV"
+  },
+  {
+    "value": "AED 9M",
+    "value_ar": "9 ملايين درهم",
+    "label": {
+      "en": "Saved by consolidating maintenance contracts",
+      "ar": "وفورات حققها توحيد عقود الصيانة"
+    },
+    "src": "CV"
+  },
+  {
+    "value": "ISO/IEC 27001",
+    "label": {
+      "en": "Information security certification achieved",
+      "ar": "شهادة أمن المعلومات التي حققتها المؤسسة"
+    },
+    "src": "CV"
+  },
+  {
+    "value": "14",
+    "label": {
+      "en": "AI agents launched in June 2026",
+      "ar": "وكيلًا للذكاء الاصطناعي أُطلقت في يونيو 2026"
+    },
+    "src": "WAM, 12 Jun 2026; Al Bayan, 12 Jun 2026"
+  },
+  {
+    "value": "170",
+    "label": {
+      "en": "Professionals trained in AI workshops (2026)",
+      "ar": "متدربًا في ورش الذكاء الاصطناعي (2026)"
+    },
+    "src": "ELIA workshop table"
+  }
+]

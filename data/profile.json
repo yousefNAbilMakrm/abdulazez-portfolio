@@ -1,0 +1,40 @@
+{
+ "name": {
+  "en": "Abdulazez Al Amim",
+  "ar": "عبدالعزيز سالم العميم"
+ },
+ "title": {
+  "en": "Director of Information Technology and Digital Solutions Department",
+  "ar": "مدير إدارة تقنية المعلومات والحلول الرقمية"
+ },
+ "organization": {
+  "en": "National Library and Archives, UAE",
+  "ar": "الأرشيف والمكتبة الوطنية، الإمارات"
+ },
+ "title_full_ar": "مدير إدارة تقنية المعلومات والحلول الرقمية بالأرشيف والمكتبة الوطنية",
+ "location": {
+  "en": "Abu Dhabi, United Arab Emirates",
+  "ar": "أبوظبي، الإمارات العربية المتحدة"
+ },
+ "tagline": {
+  "en": "Leading digital transformation and responsible AI for the UAE's national memory.",
+  "ar": "يقود التحول الرقمي والذكاء الاصطناعي المسؤول في خدمة الذاكرة الوطنية لدولة الإمارات."
+ },
+ "contact": {
+  "email": "abdulaziz_salem@hotmail.com",
+  "phone": "+971 56 999 9229",
+  "linkedin": "https://linkedin.com/in/abdulazez-alamim-bb044559",
+  "researchgate": "https://www.researchgate.net/profile/Abdulazez-Alamim-2",
+  "website": "https://asa1918.ae"
+ },
+ "languages": {
+  "en": [
+   "Arabic",
+   "English"
+  ],
+  "ar": [
+   "العربية",
+   "الإنجليزية"
+  ]
+ }
+}
