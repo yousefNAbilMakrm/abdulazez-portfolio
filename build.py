@@ -64,7 +64,7 @@ UI_TEXT = {
 # ---------------- contact form ----------------
 # Messages are delivered by Web3Forms to the address the access key was created with.
 # Paste the key here. While it is empty, nothing is sent.
-FORM_ACCESS_KEY = ''
+FORM_ACCESS_KEY = '4e9854e8-5359-4c5e-b101-2b5136dd8361'
 FORM_ENDPOINT = 'https://api.web3forms.com/submit'
 FORM_TEXT = {
  'en': dict(q='What brings you here?', name='Your name', email='Your email', message='Message', send='Send message', sending='Sending…',
