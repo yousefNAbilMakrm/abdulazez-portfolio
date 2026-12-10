@@ -68,10 +68,10 @@ FORM_ACCESS_KEY = '4e9854e8-5359-4c5e-b101-2b5136dd8361'
 FORM_ENDPOINT = 'https://api.web3forms.com/submit'
 FORM_TEXT = {
  'en': dict(q='What brings you here?', name='Your name', email='Your email', message='Message', send='Send message', sending='Sending…',
-            ok='Thank you. Your message has been sent.', fail='Sorry, the message was not sent. Please try again or use LinkedIn.',
+            ok='Thank you for reaching out. It\'s a pleasure to hear from you, and we wish you a wonderful day.', fail='Sorry, the message was not sent. Please try again or use LinkedIn.',
             off='Preview only: sending is not connected yet.', note='Your details are used only to reply to you.'),
  'ar': dict(q='ما الغرض من تواصلك؟', name='الاسم', email='البريد الإلكتروني', message='الرسالة', send='إرسال الرسالة', sending='جارٍ الإرسال…',
-            ok='شكرًا لك، تم إرسال رسالتك.', fail='عذرًا، لم تُرسل الرسالة. حاول مرة أخرى أو تواصل عبر LinkedIn.',
+            ok='شكرًا لتواصلكم. سعدنا برسالتكم، ونتمنى لكم يومًا سعيدًا.', fail='عذرًا، لم تُرسل الرسالة. حاول مرة أخرى أو تواصل عبر LinkedIn.',
             off='للمعاينة فقط: لم يتم ربط الإرسال بعد.', note='تُستخدم بياناتك للرد عليك فقط.'),
 }
 # key, (English, Arabic) label, extra fields as (name, input type, English, Arabic)
