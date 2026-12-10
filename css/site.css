@@ -215,7 +215,7 @@ details.role li { margin-bottom: 8px; }
 .form { padding: 28px; display: flex; flex-direction: column; gap: 18px; }
 .form:hover { transform: none; }
 .form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-.form [hidden] { display: none; }
+.form [hidden] { display: none !important; }
 .form legend { padding: 0; margin-bottom: 12px; font-size: 18px; font-weight: 500; }
 .picks { display: flex; flex-wrap: wrap; gap: 8px; }
 .pick { position: relative; }
