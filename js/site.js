@@ -66,6 +66,31 @@
   pal.addEventListener('click', (ev) => { if (ev.target === pal) pal.close(); });
 })();
 
+/* contact form: show the fields for the chosen reason, then send */
+(() => {
+  const form = document.getElementById('contactForm');
+  if (!form) return;
+  const status = form.querySelector('.status'), go = form.querySelector('.go');
+  const sync = () => {
+    const topic = form.querySelector('[name="topic"]:checked').value;
+    form.querySelectorAll('[data-topic]').forEach(g => { g.hidden = g.disabled = g.dataset.topic !== topic; });
+  };
+  form.addEventListener('change', (ev) => { if (ev.target.name === 'topic') sync(); });
+  sync(); go.disabled = false;
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const url = form.dataset.endpoint;
+    if (!url) { status.textContent = form.dataset.off; return; }
+    go.disabled = true; status.textContent = form.dataset.sending;
+    try {
+      const res = await fetch(url, { method: 'POST', body: new URLSearchParams(new FormData(form)) });
+      if (!(await res.json()).ok) throw new Error('not sent');
+      form.reset(); sync(); status.textContent = form.dataset.ok;
+    } catch (e) { status.textContent = form.dataset.fail; }
+    go.disabled = false;
+  });
+})();
+
 /* night mode: bright is the default; the choice is remembered on this device */
 (() => {
   const btn = document.getElementById('themeBtn'), root = document.documentElement;
