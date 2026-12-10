@@ -83,16 +83,16 @@ FORM_TOPICS = [
 def contact_form(L):
     F = FORM_TEXT[L]; i = 1 if L == 'ar' else 0
     def field(name, kind, label, extra=''):
-        return f'<label><span>{e(label)}</span><input type="{kind}" name="{name}"{extra}></label>'
-    chips = ''.join(f'<label class="pick"><input type="radio" name="topic" value="{e(k)}"{" checked" if n == 0 else ""}><span>{e(lbl[i])}</span></label>' for n, (k, lbl, _) in enumerate(FORM_TOPICS))
+        return f'<label class="field"><span class="lbl">{e(label)}</span><input type="{kind}" name="{name}"{extra}></label>'
+    chips = ''.join(f'<label class="pick"><input type="radio" name="topic" value="{e(k)}"{" checked" if n == 0 else ""}><span class="chip">{e(lbl[i])}</span></label>' for n, (k, lbl, _) in enumerate(FORM_TOPICS))
     groups = ''.join(f'<fieldset class="row" data-topic="{e(k)}"{"" if n == 0 else " hidden disabled"}>' + ''.join(field(f[0], f[1], f[2 + i], ' min="1"' if f[1] == 'number' else ' maxlength="150"') for f in fs) + '</fieldset>' for n, (k, _, fs) in enumerate(FORM_TOPICS))
     return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT)}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
             f'<fieldset class="picks"><legend>{e(F["q"])}</legend>{chips}</fieldset>'
             '<div class="row">' + field('name', 'text', F['name'], ' required maxlength="100" autocomplete="name"') + field('email', 'email', F['email'], ' required maxlength="150" autocomplete="email" dir="ltr"') + '</div>'
             + groups +
-            f'<label><span>{e(F["message"])}</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>'
+            f'<label class="field"><span class="lbl">{e(F["message"])}</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>'
             '<input class="trap" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">'
-            f'<div class="send"><button type="submit" class="go" disabled>{e(F["send"])}</button><small>{e(F["note"])}</small></div>'
+            f'<div class="send"><button type="submit" class="btn-ghost go" disabled>{e(F["send"])}</button><span class="lbl">{e(F["note"])}</span></div>'
             '<p class="status" role="status"></p></form>')
 
 SECTION_IDS = ['about', 'experience', 'skills', 'awards', 'workshops', 'speaking', 'projects', 'achievements', 'insights', 'contact']
