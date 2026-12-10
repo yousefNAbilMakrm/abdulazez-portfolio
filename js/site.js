@@ -73,6 +73,7 @@
   const status = form.querySelector('.status'), go = form.querySelector('.go');
   const sync = () => {
     const topic = form.querySelector('[name="topic"]:checked').value;
+    form.elements.subject.value = `Website: ${topic}`;
     form.querySelectorAll('[data-topic]').forEach(g => { g.hidden = g.disabled = g.dataset.topic !== topic; });
   };
   form.addEventListener('change', (ev) => { if (ev.target.name === 'topic') sync(); });
@@ -84,7 +85,7 @@
     go.disabled = true; status.textContent = form.dataset.sending;
     try {
       const res = await fetch(url, { method: 'POST', body: new URLSearchParams(new FormData(form)) });
-      if (!(await res.json()).ok) throw new Error('not sent');
+      if (!(await res.json()).success) throw new Error('not sent');
       form.reset(); sync(); status.textContent = form.dataset.ok;
     } catch (e) { status.textContent = form.dataset.fail; }
     go.disabled = false;

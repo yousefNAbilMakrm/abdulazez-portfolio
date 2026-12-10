@@ -62,8 +62,10 @@ UI_TEXT = {
             footer='© 2026 عبدالعزيز سالم العميم', night='الوضع الليلي', pal_ph='ابحث في الأقسام والمشاريع…', pal_sec='قسم', pal_proj='مشروع', close='إغلاق'),
 }
 # ---------------- contact form ----------------
-# Paste the sending link here once it exists. While it is empty, nothing is sent.
-FORM_ENDPOINT = ''
+# Messages are delivered by Web3Forms to the address the access key was created with.
+# Paste the key here. While it is empty, nothing is sent.
+FORM_ACCESS_KEY = ''
+FORM_ENDPOINT = 'https://api.web3forms.com/submit'
 FORM_TEXT = {
  'en': dict(q='What brings you here?', name='Your name', email='Your email', message='Message', send='Send message', sending='Sending…',
             ok='Thank you. Your message has been sent.', fail='Sorry, the message was not sent. Please try again or use LinkedIn.',
@@ -86,12 +88,13 @@ def contact_form(L):
         return f'<label class="field"><span class="lbl">{e(label)}</span><input type="{kind}" name="{name}"{extra}></label>'
     chips = ''.join(f'<label class="pick"><input type="radio" name="topic" value="{e(k)}"{" checked" if n == 0 else ""}><span class="chip">{e(lbl[i])}</span></label>' for n, (k, lbl, _) in enumerate(FORM_TOPICS))
     groups = ''.join(f'<fieldset class="row" data-topic="{e(k)}"{"" if n == 0 else " hidden disabled"}>' + ''.join(field(f[0], f[1], f[2 + i], ' min="1"' if f[1] == 'number' else ' maxlength="150"') for f in fs) + '</fieldset>' for n, (k, _, fs) in enumerate(FORM_TOPICS))
-    return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT)}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
+    return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT if FORM_ACCESS_KEY else '')}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
+            f'<input type="hidden" name="access_key" value="{e(FORM_ACCESS_KEY)}"><input type="hidden" name="subject">'
             f'<fieldset class="picks"><legend>{e(F["q"])}</legend>{chips}</fieldset>'
             '<div class="row">' + field('name', 'text', F['name'], ' required maxlength="100" autocomplete="name"') + field('email', 'email', F['email'], ' required maxlength="150" autocomplete="email" dir="ltr"') + '</div>'
             + groups +
             f'<label class="field"><span class="lbl">{e(F["message"])}</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>'
-            '<input class="trap" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            '<input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">'
             f'<div class="send"><button type="submit" class="btn-ghost go" disabled>{e(F["send"])}</button><span class="lbl">{e(F["note"])}</span></div>'
             '<p class="status" role="status"></p></form>')
 
