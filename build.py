@@ -61,6 +61,43 @@ UI_TEXT = {
             contact_h='يرحّب بتواصل جهات التوظيف ومنظّمي ورش العمل والشركاء.', website='الموقع الإلكتروني',
             footer='© 2026 عبدالعزيز سالم العميم', night='الوضع الليلي', pal_ph='ابحث في الأقسام والمشاريع…', pal_sec='قسم', pal_proj='مشروع', close='إغلاق'),
 }
+# ---------------- contact form ----------------
+# Messages are delivered by Web3Forms to the address the access key was created with.
+# Paste the key here. While it is empty, nothing is sent.
+FORM_ACCESS_KEY = '4e9854e8-5359-4c5e-b101-2b5136dd8361'
+FORM_ENDPOINT = 'https://api.web3forms.com/submit'
+FORM_TEXT = {
+ 'en': dict(q='Let\'s connect', name='Your name', email='Your email', message='Message', send='Send message', sending='Sending…',
+            ok='Thank you for reaching out. It\'s a pleasure to hear from you, and we wish you a wonderful day.', fail='Sorry, the message was not sent. Please try again or use LinkedIn.',
+            off='Preview only: sending is not connected yet.', note='Your details are used only to reply to you.'),
+ 'ar': dict(q='لنتواصل', name='الاسم', email='البريد الإلكتروني', message='الرسالة', send='إرسال الرسالة', sending='جارٍ الإرسال…',
+            ok='شكرًا لتواصلكم. سعدنا برسالتكم، ونتمنى لكم يومًا سعيدًا.', fail='عذرًا، لم تُرسل الرسالة. حاول مرة أخرى أو تواصل عبر LinkedIn.',
+            off='للمعاينة فقط: لم يتم ربط الإرسال بعد.', note='تُستخدم بياناتك للرد عليك فقط.'),
+}
+# key, (English, Arabic) label, extra fields as (name, input type, English, Arabic)
+FORM_TOPICS = [
+ ('Workshop invitation', ('Invite to a workshop', 'دعوة لورشة عمل'), [('organisation', 'text', 'Organisation', 'الجهة'), ('preferred_date', 'date', 'Preferred date', 'التاريخ المقترح'), ('participants', 'number', 'Number of participants', 'عدد المشاركين')]),
+ ('Speaking or media', ('Speaking or media', 'مشاركة أو إعلام'), [('event', 'text', 'Event or media outlet', 'الفعالية أو الوسيلة الإعلامية'), ('event_date', 'date', 'Date', 'التاريخ')]),
+ ('Career opportunity', ('Career opportunity', 'فرصة مهنية'), [('company', 'text', 'Company', 'الشركة'), ('role', 'text', 'Role', 'المنصب')]),
+ ('Partnership', ('Partnership', 'شراكة'), [('organisation', 'text', 'Organisation', 'الجهة')]),
+]
+
+def contact_form(L):
+    F = FORM_TEXT[L]; i = 1 if L == 'ar' else 0
+    def field(name, kind, label, extra=''):
+        return f'<label class="field"><span class="lbl">{e(label)}</span><input type="{kind}" name="{name}"{extra}></label>'
+    chips = ''.join(f'<label class="pick"><input type="radio" name="topic" value="{e(k)}"{" checked" if n == 0 else ""}><span class="chip">{e(lbl[i])}</span></label>' for n, (k, lbl, _) in enumerate(FORM_TOPICS))
+    groups = ''.join(f'<fieldset class="row" data-topic="{e(k)}"{"" if n == 0 else " hidden disabled"}>' + ''.join(field(f[0], f[1], f[2 + i], ' min="1"' if f[1] == 'number' else ' maxlength="150"') for f in fs) + '</fieldset>' for n, (k, _, fs) in enumerate(FORM_TOPICS))
+    return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT if FORM_ACCESS_KEY else "")}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
+            f'<input type="hidden" name="access_key" value="{e(FORM_ACCESS_KEY)}"><input type="hidden" name="subject">'
+            f'<fieldset class="picks"><legend>{e(F["q"])}</legend>{chips}</fieldset>'
+            '<div class="row">' + field('name', 'text', F['name'], ' required maxlength="100" autocomplete="name"') + field('email', 'email', F['email'], ' required maxlength="150" autocomplete="email" dir="ltr"') + '</div>'
+            + groups +
+            f'<label class="field"><span class="lbl">{e(F["message"])}</span><textarea name="message" rows="5" required maxlength="3000"></textarea></label>'
+            '<input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            f'<div class="send"><button type="submit" class="btn-ghost go" disabled>{e(F["send"])}</button><span class="lbl">{e(F["note"])}</span></div>'
+            '<p class="status" role="status"></p></form>')
+
 SECTION_IDS = ['about', 'experience', 'skills', 'awards', 'workshops', 'speaking', 'projects', 'achievements', 'insights', 'contact']
 
 MILESTONES = [
@@ -224,7 +261,7 @@ def build(L):
     P(f'<section class="sec"><div class="wrap">{head(13, "s_contact", "contact")}<div class="contact">'
       f'<div class="card intro rv"><h3>{e(T["contact_h"])}</h3><p>{e(profile["tagline"][L])}</p></div>'
       '<div class="card links rv">' + ''.join(f'<a href="{e(u)}" target="_blank" rel="noopener"><span>{e(k)}</span><span dir="ltr" style="text-align:{"right" if ar else "left"}">{e(v)}</span></a>' for k, v, u in links) + '</div>'
-      '</div></div></section></main>')
+      '</div>' + contact_form(L) + '</div></section></main>')
     P(f'<footer>{e(T["footer"])}</footer>')
     P(f'<dialog class="pal" id="pal" aria-label="{e(T["search"])}"><input type="search" id="palInput" placeholder="{e(T["pal_ph"])}" aria-label="{e(T["search"])}" autocomplete="off"><ul id="palList" role="listbox"></ul></dialog>')
 

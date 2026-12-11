@@ -35,7 +35,7 @@ Home · About · Leadership experience · Skills & education · Awards · Worksh
 
 ## Deliberately left out
 
-No phone number, email address or CV download, and no photos on the projects, as requested. Contact shows LinkedIn, ResearchGate and his website.
+No phone number, email address or CV download, and no photos on the projects, as requested. Contact shows LinkedIn, ResearchGate, his website and a message form. The form uses Web3Forms and sends nothing until `FORM_ACCESS_KEY` is set in `build.py`.
 
 ## Motion
 
