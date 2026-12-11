@@ -88,7 +88,7 @@ def contact_form(L):
         return f'<label class="field"><span class="lbl">{e(label)}</span><input type="{kind}" name="{name}"{extra}></label>'
     chips = ''.join(f'<label class="pick"><input type="radio" name="topic" value="{e(k)}"{" checked" if n == 0 else ""}><span class="chip">{e(lbl[i])}</span></label>' for n, (k, lbl, _) in enumerate(FORM_TOPICS))
     groups = ''.join(f'<fieldset class="row" data-topic="{e(k)}"{"" if n == 0 else " hidden disabled"}>' + ''.join(field(f[0], f[1], f[2 + i], ' min="1"' if f[1] == 'number' else ' maxlength="150"') for f in fs) + '</fieldset>' for n, (k, _, fs) in enumerate(FORM_TOPICS))
-    return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT if FORM_ACCESS_KEY else '')}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
+    return (f'<form class="card form rv" id="contactForm" method="post" data-endpoint="{e(FORM_ENDPOINT if FORM_ACCESS_KEY else "")}" data-sending="{e(F["sending"])}" data-ok="{e(F["ok"])}" data-fail="{e(F["fail"])}" data-off="{e(F["off"])}">'
             f'<input type="hidden" name="access_key" value="{e(FORM_ACCESS_KEY)}"><input type="hidden" name="subject">'
             f'<fieldset class="picks"><legend>{e(F["q"])}</legend>{chips}</fieldset>'
             '<div class="row">' + field('name', 'text', F['name'], ' required maxlength="100" autocomplete="name"') + field('email', 'email', F['email'], ' required maxlength="150" autocomplete="email" dir="ltr"') + '</div>'
