@@ -27,37 +27,37 @@ UI_TEXT = {
  'en': dict(title='Abdulazez Al Amim — Director of IT & Digital Solutions, National Library and Archives (UAE)',
             desc='Portfolio of Abdulazez Al Amim: IT leadership, digital transformation and AI at the National Library and Archives, UAE.',
             skip='Skip to content', menu='Menu', search='Search', other='العربية', other_href='ar.html', other_lang='ar',
-            nav=['About', 'Experience', 'Skills', 'Awards', 'Workshops', 'Speaking', 'Projects', 'Achievements', 'Insights', 'Contact'],
+            nav=['About', 'Experience', 'Skills', 'Awards', 'Insights', 'Workshops', 'Speaking', 'Projects', 'Achievements', 'Contact'],
             h1=['Abdulazez', 'Al Amim'], badge='ISO/IEC 27001 certified',
             s_about=('About', 'Who he is'), s_exp=('Leadership experience', '2009 to today'), s_skills=('Skills & education', 'What he brings'),
             s_awards=('Awards & recognition', '{p} personal · {i} for the institution'), s_work=('Workshops & training', '{n} workshops · {t} participants · 2026'),
             s_speak=('Speaking & media', '{n} events · {m} media appearances'), s_proj=('Projects & digital transformation', '{n} systems · {g} families'),
-            s_ach=('Key achievements', 'What changed because he was there'), s_ins=('Insights & publications', '{n} articles · 2025'),
+            s_ach=('Key achievements', 'What changed because he was there'), s_ins=('Insights & publications', '{n} publications · 2025–2026'),
             s_gal=('Gallery', '{n} photos'), s_blog=('Blog', 'First posts in preparation'), s_contact=('Contact', 'Get in touch'),
             caption='On stage at NLA IT Expo 2026, Abu Dhabi', facts=['Role', 'Institution', 'Also', 'Based in', 'Languages'],
-            role_short='Director, IT & Digital Solutions', also='Chair, AI & Digital Transformation Committee, ELIA',
+            role_short='Director, IT & Digital Solutions', also='Chair, AI & Digital Transformation Committee, ELIA · Member, Digital Transformation Committee, AFLI',
             roles_hint='Roles in detail — tap to open', lead='Leadership', tech='Technology', education='Education',
             personal='Personal', inst='For the institution', noms='Nominations', nom='Nomination', inst_head="For the institution, under his department's work",
             participants='participants', practised='What you practised', handson='Two days, hands-on', invite='Invite him to train your team',
-            in_media='In the media', lang_ar='Arabic', lang_en='English', read='Read the article', soon='Coming soon',
+            in_media='In the media', lang_ar='Arabic', lang_en='English', read='Read the article', book='Buy from ELIA', cover='Cover of the Arabic edition', soon='Coming soon',
             contact_h='Recruiters, workshop organisers and partners are welcome to get in touch.', website='Website',
             footer='© 2026 Abdulazez Al Amim', night='Night mode', pal_ph='Search sections and projects…', pal_sec='Section', pal_proj='Project', close='Close'),
  'ar': dict(title='عبدالعزيز سالم العميم — مدير إدارة تقنية المعلومات والحلول الرقمية، الأرشيف والمكتبة الوطنية',
             desc='الملف التعريفي لعبدالعزيز سالم العميم: قيادة تقنية المعلومات والتحول الرقمي والذكاء الاصطناعي في الأرشيف والمكتبة الوطنية.',
             skip='انتقل إلى المحتوى', menu='القائمة', search='بحث', other='English', other_href='index.html', other_lang='en',
-            nav=['نبذة', 'الخبرات', 'المهارات', 'الجوائز', 'ورش العمل', 'المشاركات', 'المشاريع', 'الإنجازات', 'المقالات', 'التواصل'],
+            nav=['نبذة', 'الخبرات', 'المهارات', 'الجوائز', 'المقالات', 'ورش العمل', 'المشاركات', 'المشاريع', 'الإنجازات', 'التواصل'],
             h1=['عبدالعزيز سالم', 'العميم'], badge='اعتماد ISO/IEC 27001',
             s_about=('نبذة', 'من هو'), s_exp=('الخبرات القيادية', 'من 2009 حتى اليوم'), s_skills=('المهارات والتعليم', 'ما يقدّمه'),
             s_awards=('الجوائز والتكريمات', '{p} · {i} للمؤسسة'), s_work=('ورش العمل والتدريب', '{n} ورش · {t} مشاركًا · 2026'),
             s_speak=('المشاركات والإعلام', '{n} فعاليات · {m}'), s_proj=('المشاريع والتحول الرقمي', '{n} نظامًا · {g} مجموعات'),
-            s_ach=('أبرز الإنجازات', 'ما الذي تغيّر بوجوده'), s_ins=('المقالات والمنشورات', 'مقالتان · 2025'),
+            s_ach=('أبرز الإنجازات', 'ما الذي تغيّر بوجوده'), s_ins=('المقالات والمنشورات', '{n} منشورات · 2025–2026'),
             s_gal=('معرض الصور', '{n} صور'), s_blog=('المدونة', 'أولى التدوينات قيد الإعداد'), s_contact=('التواصل', 'تواصل معه'),
             caption='على المنصة في معرض NLA IT Expo 2026، أبوظبي', facts=['الدور', 'المؤسسة', 'أيضًا', 'المقر', 'اللغات'],
-            role_short='مدير إدارة تقنية المعلومات والحلول الرقمية', also='رئيس لجنة الذكاء الاصطناعي والتحول الرقمي، جمعية المكتبات والمعلومات الإماراتية',
+            role_short='مدير إدارة تقنية المعلومات والحلول الرقمية', also='رئيس لجنة الذكاء الاصطناعي والتحول الرقمي، جمعية المكتبات والمعلومات الإماراتية؛ وعضو لجنة التحول الرقمي، الاتحاد العربي للمكتبات والمعلومات',
             roles_hint='تفاصيل الأدوار — اضغط للفتح', lead='القيادة', tech='التقنية', education='التعليم',
             personal='شخصية', inst='للمؤسسة', noms='الترشيحات', nom='ترشيح', inst_head='للمؤسسة، ضمن أعمال إدارته',
             participants='مشاركًا', practised='ما تدرّبتم عليه', handson='يومان من التطبيق العملي', invite='ادعُه لتدريب فريقك',
-            in_media='في الإعلام', lang_ar='بالعربية', lang_en='بالإنجليزية', read='اقرأ المقال', soon='قريبًا',
+            in_media='في الإعلام', lang_ar='بالعربية', lang_en='بالإنجليزية', read='اقرأ المقال', book='شراء الكتاب من الجمعية', cover='غلاف الطبعة العربية', soon='قريبًا',
             contact_h='يرحّب بتواصل جهات التوظيف ومنظّمي ورش العمل والشركاء.', website='الموقع الإلكتروني',
             footer='© 2026 عبدالعزيز سالم العميم', night='الوضع الليلي', pal_ph='ابحث في الأقسام والمشاريع…', pal_sec='قسم', pal_proj='مشروع', close='إغلاق'),
 }
@@ -98,7 +98,7 @@ def contact_form(L):
             f'<div class="send"><button type="submit" class="btn-ghost go" disabled>{e(F["send"])}</button><span class="lbl">{e(F["note"])}</span></div>'
             '<p class="status" role="status"></p></form>')
 
-SECTION_IDS = ['about', 'experience', 'skills', 'awards', 'workshops', 'speaking', 'projects', 'achievements', 'insights', 'contact']
+SECTION_IDS = ['about', 'experience', 'skills', 'awards', 'insights', 'workshops', 'speaking', 'projects', 'achievements', 'contact']
 
 MILESTONES = [
  ('2009', ('Joins the National Library and Archives', 'ينضم إلى الأرشيف والمكتبة الوطنية'), ('Network management, information security and technical support.', 'إدارة الشبكات وأمن المعلومات والدعم الفني.')),
@@ -210,6 +210,19 @@ def build(L):
       + (f'<p class="lbl rv" style="margin:0">{e(T["noms"])}</p><div class="grid2">' + ''.join(tile(None, f'{a["year"]} · {T["nom"]}', a['name'][L], a['text'][L]) for a in noms) + '</div>' if noms else '')
       + '</div></section>')
 
+    # 10 insights
+    P(f'<section class="sec"><div class="wrap">{head(10, "s_ins", "insights", n=len(pubs))}<div class="grid2">')
+    for p in pubs:
+        lang = T['lang_ar'] if p['lang'] == 'AR' else T['lang_en']
+        link = p.get('pdf') or p.get('link')
+        a = f'<a href="{e(link)}" target="_blank" rel="noopener">{e(T["book" if p.get("kind") == "book" else "read"])}</a>' if link else ''
+        body = f'<span class="k">{p["year"]} · {e(p["where"])} · {e(lang)}</span><h3 class="t" style="margin:0">{e(p["title"][L])}</h3><span class="d">{e(p["text"][L])}</span>{a}'
+        if p.get('image'):
+            P(f'<article class="card pub book rv"><a class="cover" href="{e(link)}" target="_blank" rel="noopener"><img src="{e(p["image"])}" alt="{e(T["cover"])}" width="560" height="792" loading="lazy"></a><div class="pb">{body}</div></article>')
+        else:
+            P(f'<article class="card pub rv">{body}</article>')
+    P('</div></div></section>')
+
     # 06 workshops
     tot = sum(w['participants'] for w in work['items'])
     wimg = {'Nabd Al Falah': 'nabd-al-falah-2026-08-01', 'American University': 'aud-dubai-2026-10-01'}
@@ -238,18 +251,9 @@ def build(L):
     P(f'<section class="sec"><div class="wrap">{head(9, "s_ach", "achievements")}<div class="grid3">' +
       ''.join(f'<article class="card ach rv"><span class="k">{i+1:02d}</span><h3 class="t" style="margin:0">{e(a["title"][L])}</h3><span class="d">{e(a["text"][L])}</span></article>' for i, a in enumerate(ach)) + '</div></div></section>')
 
-    # 10 insights
-    P(f'<section class="sec"><div class="wrap">{head(10, "s_ins", "insights", n=len(pubs))}<div class="grid2">')
-    for p in pubs:
-        lang = T['lang_ar'] if p['lang'] == 'AR' else T['lang_en']
-        link = p.get('pdf') or p.get('link')
-        a = f'<a href="{e(link)}" target="_blank" rel="noopener">{e(T["read"])}</a>' if link else ''
-        P(f'<article class="card pub rv"><span class="k">{p["year"]} · {e(p["where"])} · {e(lang)}</span><h3 class="t" style="margin:0">{e(p["title"][L])}</h3><span class="d">{e(p["text"][L])}</span>{a}</article>')
-    P('</div></div></section>')
-
     # 11 gallery
     P(f'<section class="sec"><div class="wrap">{head(11, "s_gal", "gallery", n=len(GALLERY))}<div class="gal">' +
-      ''.join(f'<figure class="card rv{" wide" if i in (0, 4) else ""}"><img src="{img(k)}" alt="{e(ca if ar else ce)}" loading="lazy"><figcaption>{e(ca if ar else ce)}</figcaption></figure>' for i, (k, ce, ca) in enumerate(GALLERY)) + '</div></div></section>')
+      ''.join(f'<figure class="card rv{" wide" if i in (0, 5, 7) else ""}"><img src="{img(k)}" alt="{e(ca if ar else ce)}" loading="lazy"><figcaption>{e(ca if ar else ce)}</figcaption></figure>' for i, (k, ce, ca) in enumerate(GALLERY)) + '</div></div></section>')
 
     # 12 blog
     P(f'<section class="sec"><div class="wrap">{head(12, "s_blog", "blog")}<div class="grid3">' +

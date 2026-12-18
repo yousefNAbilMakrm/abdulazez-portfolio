@@ -31,7 +31,7 @@ The page opens in the bright theme. The moon button in the header switches to ni
 
 ## Section order
 
-Home · About · Leadership experience · Skills & education · Awards · Workshops · Speaking & media · Projects · Key achievements · Insights · Gallery · Blog · Contact (sections are not numbered)
+Home · About · Leadership experience · Skills & education · Awards · Insights & publications · Workshops · Speaking & media · Projects · Key achievements · Gallery · Blog · Contact (sections are not numbered)
 
 ## Deliberately left out
 
