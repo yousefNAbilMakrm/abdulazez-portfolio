@@ -23,6 +23,27 @@
     "src": "User statement; ELIA workshop table"
   },
   {
+    "period": "Current",
+    "period_ar": "حاليًا",
+    "org": {
+      "en": "Arab Federation for Libraries and Information (AFLI)",
+      "ar": "الاتحاد العربي للمكتبات والمعلومات"
+    },
+    "role": {
+      "en": "Member, Digital Transformation Committee",
+      "ar": "عضو لجنة التحول الرقمي"
+    },
+    "points": {
+      "en": [
+        "Presented a research paper at AFLI's 37th conference in Rabat in 2026, where he was also honoured."
+      ],
+      "ar": [
+        "قدّم ورقة بحثية في المؤتمر السابع والثلاثين للاتحاد في الرباط عام 2026، وجرى تكريمه خلاله."
+      ]
+    },
+    "src": "User statement 17 Dec 2026; gallery and milestones"
+  },
+  {
     "period": "2020 – present",
     "period_ar": "2020 – حتى الآن",
     "org": {

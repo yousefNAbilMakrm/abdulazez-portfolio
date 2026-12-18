@@ -1,5 +1,24 @@
 [
   {
+    "year": "2026",
+    "lang": "AR",
+    "kind": "book",
+    "where": "ELIA",
+    "title": {
+      "en": "A Complete Guide to Creative Technology Spaces in Academic Libraries (Arabic translation)",
+      "ar": "الدليل المتكامل لمساحات التكنولوجيا الإبداعية في المكتبات الأكاديمية"
+    },
+    "text": {
+      "en": "His Arabic translation, published by the Emirates Libraries & Information Association, of a practical guide to setting up and growing media production labs, makerspaces and other creative spaces in academic libraries. Original authors: Emily Thompson, Vanessa Rodriguez, Eric Johnson, Kelsey Sheaffer and Oscar K. Keyes.",
+      "ar": "ترجمته إلى العربية، الصادرة عن جمعية المكتبات والمعلومات الإماراتية، لدليل عملي لإنشاء مختبرات الإنتاج الإعلامي ومساحات الصنّاع وغيرها من المساحات الإبداعية في المكتبات الأكاديمية وتطويرها. تأليف: إميلي تومبسون، وفانيسا رودريغيز، وإريك جونسون، وكيلسي شيفر، وأوسكار ك. كيز."
+    },
+    "file": null,
+    "link": "https://www.elia.ae/shop/a-complete-guide-to-creative-technology-spaces-in-academic-libraries",
+    "pdf": null,
+    "src": "User message and book cover 18 Dec 2026; elia.ae shop page",
+    "image": "assets/img/creative-tech-spaces-ar-cover.jpg"
+  },
+  {
     "year": "2025",
     "lang": "EN",
     "title": {
