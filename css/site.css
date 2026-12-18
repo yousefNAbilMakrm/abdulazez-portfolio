@@ -113,7 +113,7 @@ a { color: var(--teal); } a:hover { color: var(--hover); }
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 900px) { .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 680px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+@media (max-width: 680px) { .grid2, .grid3 { grid-template-columns: minmax(0, 1fr); } }
 .sub { font-size: 15px; color: var(--mut); margin-top: 8px; }
 
 /* tile: the "Speaking" card — picture on the start side, text on the other */
@@ -186,16 +186,16 @@ details.role li { margin-bottom: 8px; }
 .ach .k { font-size: 13px; color: var(--teal); font-weight: 500; }
 .ach .t { font-size: 23px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; }
 .ach .d { font-size: 15px; line-height: 1.65; color: var(--mut); }
-.pub { padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+.pub { padding: 26px; display: flex; flex-direction: column; gap: 12px; min-width: 0; overflow-wrap: anywhere; }
 .pub .k { font-size: 13px; color: var(--gold); }
 .pub .t { font-size: 23px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; }
 .pub .d { font-size: 15px; line-height: 1.65; color: var(--mut); }
 .pub a { align-self: flex-start; font-size: 14px; text-decoration: none; font-weight: 500; }
 .pub.book { grid-column: 1 / -1; flex-direction: row; align-items: flex-start; gap: 28px; }
-.pub.book .cover { flex: 0 0 170px; align-self: flex-start; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px rgba(40, 20, 70, .22); }
-.pub.book .cover img { display: block; width: 100%; height: auto; }
+.pub.book .cover { flex: 0 0 auto; width: 170px; max-width: 100%; align-self: flex-start; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px rgba(40, 20, 70, .22); }
+.pub.book .cover img { display: block; width: 100%; max-width: 100%; height: auto; }
 .pub.book .pb { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-@media (max-width: 640px) { .pub.book { flex-direction: column; } .pub.book .cover { flex-basis: auto; width: 150px; } }
+@media (max-width: 640px) { .pub.book { flex-direction: column; align-items: stretch; padding: 22px; } .pub.book .cover { width: 150px; } .pub .t { font-size: 20px; } }
 
 /* gallery */
 .gal { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
