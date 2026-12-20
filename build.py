@@ -39,7 +39,7 @@ UI_TEXT = {
             roles_hint='Roles in detail — tap to open', lead='Leadership', tech='Technology', education='Education',
             personal='Personal', inst='For the institution', noms='Nominations', nom='Nomination', inst_head="For the institution, under his department's work",
             participants='participants', practised='What you practised', handson='Two days, hands-on', invite='Invite him to train your team',
-            in_media='In the media', lang_ar='Arabic', lang_en='English', read='Read the article', book='Buy from ELIA', cover='Cover of the Arabic edition', soon='Coming soon',
+            in_media='In the media', lang_ar='Arabic', lang_en='English', read='Read the article', watch='Watch on YouTube', book='Buy from ELIA', cover='Cover of the Arabic edition', soon='Coming soon',
             contact_h='Recruiters, workshop organisers and partners are welcome to get in touch.', website='Website',
             footer='© 2026 Abdulazez Al Amim', night='Night mode', pal_ph='Search sections and projects…', pal_sec='Section', pal_proj='Project', close='Close'),
  'ar': dict(title='عبدالعزيز سالم العميم — مدير إدارة تقنية المعلومات والحلول الرقمية، الأرشيف والمكتبة الوطنية',
@@ -57,7 +57,7 @@ UI_TEXT = {
             roles_hint='تفاصيل الأدوار — اضغط للفتح', lead='القيادة', tech='التقنية', education='التعليم',
             personal='شخصية', inst='للمؤسسة', noms='الترشيحات', nom='ترشيح', inst_head='للمؤسسة، ضمن أعمال إدارته',
             participants='مشاركًا', practised='ما تدرّبتم عليه', handson='يومان من التطبيق العملي', invite='ادعُه لتدريب فريقك',
-            in_media='في الإعلام', lang_ar='بالعربية', lang_en='بالإنجليزية', read='اقرأ المقال', book='شراء الكتاب من الجمعية', cover='غلاف الطبعة العربية', soon='قريبًا',
+            in_media='في الإعلام', lang_ar='بالعربية', lang_en='بالإنجليزية', read='اقرأ المقال', watch='شاهد على يوتيوب', book='شراء الكتاب من الجمعية', cover='غلاف الطبعة العربية', soon='قريبًا',
             contact_h='يرحّب بتواصل جهات التوظيف ومنظّمي ورش العمل والشركاء.', website='الموقع الإلكتروني',
             footer='© 2026 عبدالعزيز سالم العميم', night='الوضع الليلي', pal_ph='ابحث في الأقسام والمشاريع…', pal_sec='قسم', pal_proj='مشروع', close='إغلاق'),
 }
@@ -147,10 +147,11 @@ def build(L):
                 f'<div class="kick rv"><span>{e(sub.format(**fmt))}</span><span class="rule" aria-hidden="true"></span></div>'
                 f'<h2 class="rv">{e(title)}</h2></div>')
 
-    def tile(image, kick, title, text, alt=''):
+    def tile(image, kick, title, text, alt='', link=None, link_text=''):
         pic = f'<img src="{image}" alt="{e(alt)}" loading="lazy">' if image else '<span class="bar" aria-hidden="true"></span>'
         body = f'<span class="d">{e(text)}</span>' if text else ''
-        return f'<article class="card tile rv">{pic}<div class="tx"><span class="k">{e(kick)}</span><h3 class="t" style="margin:0">{e(title)}</h3>{body}</div></article>'
+        more = f'<a class="more" href="{e(link)}" target="_blank" rel="noopener">{e(link_text)}</a>' if link else ''
+        return f'<article class="card tile rv">{pic}<div class="tx"><span class="k">{e(kick)}</span><h3 class="t" style="margin:0">{e(title)}</h3>{body}{more}</div></article>'
 
     # header
     nav = ''.join(f'<a href="#{i}">{e(lbl)}</a>' for i, lbl in zip(SECTION_IDS, T['nav']))
@@ -238,7 +239,7 @@ def build(L):
     P(f'<section class="sec"><div class="wrap">{head(7, "s_speak", "speaking", n=len(speaking), m=mcount)}<div class="grid2">' +
       ''.join(tile(img(s.get('image')), s['date_ar'] if ar else s['date'], s['event'][L], s['text'][L], s['event'][L]) for s in speaking) + '</div>'
       f'<p class="lbl rv" id="media" style="margin:0">{e(T["in_media"])}</p><div class="grid2">' +
-      ''.join(tile(None, ar_date(m['date']) if ar else m['date'], m['outlet'][L], m['text'][L]) for m in media) + '</div></div></section>')
+      ''.join(tile(None, ar_date(m['date']) if ar else m['date'], m['outlet'][L], m['text'][L], link=m.get('link'), link_text=T['watch']) for m in media) + '</div></div></section>')
 
     # 08 projects (no photos — drawers)
     P(f'<section class="sec"><div class="wrap">{head(8, "s_proj", "projects", n=len(projects["items"]), g=len(projects["groups"]))}')

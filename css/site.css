@@ -190,6 +190,7 @@ details.role li { margin-bottom: 8px; }
 .pub .k { font-size: 13px; color: var(--gold); }
 .pub .t { font-size: 23px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; }
 .pub .d { font-size: 15px; line-height: 1.65; color: var(--mut); }
+.tile .more { align-self: flex-start; margin-top: 4px; font-size: 14px; font-weight: 500; text-decoration: none; }
 .pub a { align-self: flex-start; font-size: 14px; text-decoration: none; font-weight: 500; }
 .pub.book { grid-column: 1 / -1; flex-direction: row; align-items: flex-start; gap: 28px; }
 .pub.book .cover { flex: 0 0 auto; width: 170px; max-width: 100%; align-self: flex-start; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px rgba(40, 20, 70, .22); }
